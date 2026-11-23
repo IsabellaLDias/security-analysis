@@ -1,0 +1,3977 @@
+{
+  "recorte": {
+    "inicio": "2022-01-01",
+    "fim": "2024-12-31"
+  },
+  "responsavel": "Isabela",
+  "data_revisao": "2026-11-22",
+  "metodo": "Revisão assistida dos comunicados HTML oficiais e de trechos dos relatórios correspondentes; classificação explícita por episódio, sem inferir ataque ou IA a partir de palavras-chave.",
+  "nota_sondagem": "Uma sondagem inicial consultou pontualmente a rota de API de um incidente por provedor. Após a leitura do robots.txt, a coleta definitiva foi feita exclusivamente por páginas HTML permitidas. As respostas de API da sondagem não compõem a base nem fundamentam as classificações.",
+  "avisos_selecionados": 201,
+  "episodios_retidos": 198,
+  "excluidos": 4,
+  "avisos_desdobrados": 1,
+  "agregacoes_entre_urls": 0,
+  "triagem": [
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-01-26",
+      "url_incidente": "https://discordstatus.com/incidents/pllv57603svq",
+      "titulo_original": "API Outage",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "discord-pllv57603svq",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:41.469060+00:00",
+      "sha256_html": "555ff0f05705b1cbb066708cddadad72521f71a248f39b41d90c3fb0fda61adb"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-01-26",
+      "url_incidente": "https://discordstatus.com/incidents/bcqpwv2cvn06",
+      "titulo_original": "Connection and Send Message issues",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-bcqpwv2cvn06",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:42.593305+00:00",
+      "sha256_html": "0eee6bd7a40495955360caf97ab9f04cdfdbe4163ec961751adc9ca0759200e3"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-02-15",
+      "url_incidente": "https://discordstatus.com/incidents/rn7lfvwzvzvh",
+      "titulo_original": "General API and session issues",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-rn7lfvwzvzvh",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:43.795214+00:00",
+      "sha256_html": "5cd3203d8b4519595621bce92bb77fcfee938ed4c4f5cbfca5439d42a7605368"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-03-02",
+      "url_incidente": "https://discordstatus.com/incidents/qtrlftgt2q1y",
+      "titulo_original": "Low message send and API availability",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-qtrlftgt2q1y",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:44.782529+00:00",
+      "sha256_html": "489ed0aacd1f48ae3e0a53b47d151b834f68458f1dd242dbaf25f9dae056e88d"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-03-08",
+      "url_incidente": "https://discordstatus.com/incidents/cjdx9txnrv03",
+      "titulo_original": "Increase API Error Rate and Push Error Rate",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "discord-cjdx9txnrv03",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:45.994288+00:00",
+      "sha256_html": "142332c1c67662eb6405a68e786d48e899a48a830336b8cbe162772ce1c07c66"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-03-21",
+      "url_incidente": "https://discordstatus.com/incidents/hf9g6054hg20",
+      "titulo_original": "Guild Updates Failing",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-hf9g6054hg20",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:46.983623+00:00",
+      "sha256_html": "ac41381bdb3148da9e09879ecf5ea0e1462b6c6083e38bc5ec6523ce309c66ae"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-04-28",
+      "url_incidente": "https://discordstatus.com/incidents/zrbh2611vdwk",
+      "titulo_original": "Elevated error rates for purchases and subscription renewals",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-zrbh2611vdwk",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:48.215898+00:00",
+      "sha256_html": "02760bfbb4f9d47bfcf280821987e9a9f5c0331f03a6162fc061d0c290d0f15a"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-06-02",
+      "url_incidente": "https://discordstatus.com/incidents/qnf63136d0z5",
+      "titulo_original": "Rotterdam voice region offline",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "discord-qnf63136d0z5",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:49.265320+00:00",
+      "sha256_html": "bc3f4f22514a02ab60a48cf14ed2ebed068e831908fd20f84e923bf49789967e"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-06-09",
+      "url_incidente": "https://discordstatus.com/incidents/cfghw8fhccn5",
+      "titulo_original": "Ongoing errors",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-cfghw8fhccn5",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:50.352186+00:00",
+      "sha256_html": "d74ad41777253c498ff392b10451c297933d1d0cb433a850cf8bfc73c2f52d99"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-07-19",
+      "url_incidente": "https://discordstatus.com/incidents/b0978tyfv35v",
+      "titulo_original": "Increased latency and errors across API",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-b0978tyfv35v",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:51.466659+00:00",
+      "sha256_html": "9123cce1f9d3ae589b52af649adb345752619b30c0c1365d14176dba6aad403b"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-08-10",
+      "url_incidente": "https://discordstatus.com/incidents/p0mf6hdctp4x",
+      "titulo_original": "Discord API Availability",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-p0mf6hdctp4x",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:52.593299+00:00",
+      "sha256_html": "964cb4f313a69b8e1500739ecd889e35386836763e75e8aa94e7df1bd990c8fc"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-12-02",
+      "url_incidente": "https://discordstatus.com/incidents/d854c6d1h3ps",
+      "titulo_original": "Paypal and Venmo payments for Nitro and other products are not functioning",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-d854c6d1h3ps",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:53.589444+00:00",
+      "sha256_html": "954374f081eec57039da17b777c7bb40dd56d1144a3aa8abd610f6c4d8c8f465"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-12-05",
+      "url_incidente": "https://discordstatus.com/incidents/g4sdylljnh9c",
+      "titulo_original": "Message and Sessions Availability Degraded",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-g4sdylljnh9c",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:54.735126+00:00",
+      "sha256_html": "efd6359a5642dbbb0e05a4196357ded6fb2510a19aabebea9d1988e1e96289f2"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2022-12-14",
+      "url_incidente": "https://discordstatus.com/incidents/7l152w3wd5jd",
+      "titulo_original": "Third Party Outage",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-7l152w3wd5jd",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:55.865975+00:00",
+      "sha256_html": "59c77d4046ddca8133216ab2d83a7d899d7640c3422a5c53c651fb6781060661"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-02-28",
+      "url_incidente": "https://discordstatus.com/incidents/3hnnd9j68hgv",
+      "titulo_original": "Search Errors",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-3hnnd9j68hgv",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:56.997230+00:00",
+      "sha256_html": "09f4a3d4ff12650c8e213f7310cad9705e984207ee5e55451c0e1a038da5f76a"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-03-25",
+      "url_incidente": "https://discordstatus.com/incidents/9b30p7184m8g",
+      "titulo_original": "Search Errors in DM/GDMs",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-9b30p7184m8g",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:58.013653+00:00",
+      "sha256_html": "5693ab8407e52b95f254980aefb58f9e97f43d44a94b3e75accee5132cbfbc47"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-06-04",
+      "url_incidente": "https://discordstatus.com/incidents/xbmd97zcdj83",
+      "titulo_original": "Elevated API error rates and latency",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-xbmd97zcdj83",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:43:59.107034+00:00",
+      "sha256_html": "cba3bc37310c36e99be2034524d89c4b50f0259230d63ac768ccf1d28664b8c8"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-06-20",
+      "url_incidente": "https://discordstatus.com/incidents/078dpkg00wcw",
+      "titulo_original": "Login issues for non-MFA users",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-078dpkg00wcw",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:00.291075+00:00",
+      "sha256_html": "aacb2d091ced849ae9b7e530a8235e5e2f9b1e4d90a0f2771c0fddc7f9a532d3"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-07-09",
+      "url_incidente": "https://discordstatus.com/incidents/2zb6fq933mhm",
+      "titulo_original": "API Service Disruption",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-2zb6fq933mhm",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:01.371551+00:00",
+      "sha256_html": "e424510752584050f821a392fc39637d9cf455a27cff2f8f0729bc2fe5b2026a"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-07-11",
+      "url_incidente": "https://discordstatus.com/incidents/5lt736f2nmgw",
+      "titulo_original": "Guilds Unavailable",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-5lt736f2nmgw",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:02.383366+00:00",
+      "sha256_html": "2c6d585127fe911738bb464c312ad3ba21c9f20a7c77c3e69999ab3ee2ce70fb"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-08-24",
+      "url_incidente": "https://discordstatus.com/incidents/5xr5245wwrcb",
+      "titulo_original": "Elevated errors adding payment sources",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-5xr5245wwrcb",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:03.472087+00:00",
+      "sha256_html": "39384b07218e973ce21eae3b6f500c6ec6d5bb5355bf883a0d6f1c247d3e0e54"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-09-13",
+      "url_incidente": "https://discordstatus.com/incidents/2mp3z17hjt6s",
+      "titulo_original": "Apple push timeouts",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-2mp3z17hjt6s",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:04.607801+00:00",
+      "sha256_html": "267fa41dd2cfa3cffe37282652e7ea85167b0ea08a8581c138acd2d83d4a6228"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-09-27",
+      "url_incidente": "https://discordstatus.com/incidents/5pljbg4lrxh2",
+      "titulo_original": "Voice Channel Awaiting Endpoint",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-5pljbg4lrxh2",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:05.779511+00:00",
+      "sha256_html": "25bae65620df6c14a76fc3bb7120d09b3e1f0b3f0bc6762e99a7ed333671519e"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-10-05",
+      "url_incidente": "https://discordstatus.com/incidents/9mnpddv7jtl4",
+      "titulo_original": "Discord MacOS Desktop Client Crashing",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "discord-9mnpddv7jtl4",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:06.694820+00:00",
+      "sha256_html": "81478a55e3363080f34f18276b464e724b7365c9514a32412936017f626a9de0"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-11-07",
+      "url_incidente": "https://discordstatus.com/incidents/gg98mhfdl7t6",
+      "titulo_original": "Elevated API Latency and Errors",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-gg98mhfdl7t6",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:07.909137+00:00",
+      "sha256_html": "23462361ae3e304bba08f982dfdcb3ec412f47676bd67259d08d44779c1cfc09"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-11-09",
+      "url_incidente": "https://discordstatus.com/incidents/xv4m0q74pbqj",
+      "titulo_original": "Voice connection issues in US Central",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-xv4m0q74pbqj",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:09.069839+00:00",
+      "sha256_html": "c4dd20a4e66871ecba30305fd1bd62b529cfd35901074f3dbabd82ab8c5a01de"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-11-15",
+      "url_incidente": "https://discordstatus.com/incidents/ftt97ph2523n",
+      "titulo_original": "Elevated Clients Crashes and Partial Connection Issue",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-ftt97ph2523n",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:10.089013+00:00",
+      "sha256_html": "984c554bfc21d3c5fb135f298f14908ee6195bc8694a5604e84e077145eca6d1"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-12-15",
+      "url_incidente": "https://discordstatus.com/incidents/g1wscdngpyx9",
+      "titulo_original": "Degraded and Unavailable Servers",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-g1wscdngpyx9",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:11.381143+00:00",
+      "sha256_html": "9c148f1a210b87b30f8be2897e5d064474bb51a2e11be36f0c66ea074b85178a"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2023-12-28",
+      "url_incidente": "https://discordstatus.com/incidents/yt5kcp8wlch7",
+      "titulo_original": "Voice issues in Europe",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "discord-yt5kcp8wlch7",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:12.362200+00:00",
+      "sha256_html": "9108defe0022c3ee69fcdd93d3cd0e6a435ff0693b10bb74364cf967802fd9ff"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-01-13",
+      "url_incidente": "https://discordstatus.com/incidents/fk1j1k37l9mt",
+      "titulo_original": "Media unable to load",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "discord-fk1j1k37l9mt",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:13.456241+00:00",
+      "sha256_html": "59f001977c3f4e60d0aeb653a7932a9d54bc827888f29f6a4d8aaa3f152dd55a"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-01-26",
+      "url_incidente": "https://discordstatus.com/incidents/0603hv8mtk20",
+      "titulo_original": "Discord iOS in-app purchase error rates elevated",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-0603hv8mtk20",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:14.469151+00:00",
+      "sha256_html": "aacaae4b030caf740d5bcd61091cc4b16d54255a831fafbaf476b0eff22909c8"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-02-12",
+      "url_incidente": "https://discordstatus.com/incidents/rq6gkjd91qnj",
+      "titulo_original": "Elevated errors adding payment sources",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-rq6gkjd91qnj",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:15.557989+00:00",
+      "sha256_html": "e9f4aa47d506f739979d7e0d0f7da71ee8988cb392c97215070644f52bf6a00b"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-03-15",
+      "url_incidente": "https://discordstatus.com/incidents/v1vvlw7rvt6b",
+      "titulo_original": "Media unable to load",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-v1vvlw7rvt6b",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:16.667412+00:00",
+      "sha256_html": "e482ced087e9734d925e4355b8ebbc27936d86b7559198080f503a377fd17fc5"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-03-19",
+      "url_incidente": "https://discordstatus.com/incidents/j002tth56xzr",
+      "titulo_original": "Ongoing voice capacity incident in Brazil voice region",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-j002tth56xzr",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:17.896859+00:00",
+      "sha256_html": "5bf1563505289ae686e42648509efead1ec1fe1296b7b0bfc348818403f77a4c"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-03-28",
+      "url_incidente": "https://discordstatus.com/incidents/hk1qfrdr4944",
+      "titulo_original": "Issues with deleting guilds",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-hk1qfrdr4944",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:18.882303+00:00",
+      "sha256_html": "d5a1c70d9d42faa9019615d70ac7d85f95f281adcddda12abd7f4e6dd0933a86"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-04-08",
+      "url_incidente": "https://discordstatus.com/incidents/1vlhvhz07l6q",
+      "titulo_original": "Bots unable to send messages",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-1vlhvhz07l6q",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:20.064158+00:00",
+      "sha256_html": "d8943a792e9e1485e936a0b6d1657b40ad056dc4b1310e76c90ef5730027e403"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-05-03",
+      "url_incidente": "https://discordstatus.com/incidents/4z88xmn4qxxc",
+      "titulo_original": "General issues with Discord service availability and API",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-4z88xmn4qxxc",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:21.077023+00:00",
+      "sha256_html": "f0b9d1b741d12a9597a95cd5143c2c42f4e5e1471340ce3486db1479b1a56891"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-05-31",
+      "url_incidente": "https://discordstatus.com/incidents/056qg48nzk74",
+      "titulo_original": "Voice server issues in sydney",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-056qg48nzk74",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:22.244771+00:00",
+      "sha256_html": "27f57c65950ddda9d1f256b31171328ebcbb297b18d50dc6ab67bebb1600ae13"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-06-11",
+      "url_incidente": "https://discordstatus.com/incidents/9jsfqjk8tc47",
+      "titulo_original": "errors starting sessions, sending messages, and other api endpoints",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "discord-9jsfqjk8tc47",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:23.376381+00:00",
+      "sha256_html": "22e43055e4def31b090be5d01aa7a060585aa04c9e0914e21890e2e199772c6f"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-07-29",
+      "url_incidente": "https://discordstatus.com/incidents/779mthsx9zx2",
+      "titulo_original": "Issue with session starts",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-779mthsx9zx2",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:24.374667+00:00",
+      "sha256_html": "718878c8594cb0aae98fbdea2ffdde31ae02fcb0df6fb14ee1a5a4e6194b42a6"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-09-12",
+      "url_incidente": "https://discordstatus.com/incidents/k3k8z3htsmq1",
+      "titulo_original": "Voice and Video issues on some servers",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-k3k8z3htsmq1",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:25.658674+00:00",
+      "sha256_html": "4ef9e45d3c4a62664c56faec2a0cdac09f32f391cf72d4b3e655cb5651c2ccdd"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-09-23",
+      "url_incidente": "https://discordstatus.com/incidents/q46p85t15s4t",
+      "titulo_original": "Media Proxy instability",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-q46p85t15s4t",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:26.562858+00:00",
+      "sha256_html": "bffcb7115e6f2fd05d01569ce8a8dbee62ac8d558348ef0b650da6575d6274f2"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-10-16",
+      "url_incidente": "https://discordstatus.com/incidents/n255zmx3k11k",
+      "titulo_original": "Elevated API Latency, multiple endpoints impacted",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-n255zmx3k11k",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:27.815490+00:00",
+      "sha256_html": "a4ec6c297db46693c0d99695b62633ddb65b2871065f7a7fd62a34853b6cd1b6"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-10-25",
+      "url_incidente": "https://discordstatus.com/incidents/tfqyj3yyp90g",
+      "titulo_original": "External links not unfurling",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-tfqyj3yyp90g",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:28.752095+00:00",
+      "sha256_html": "5bbbc2cdd28d9bcb573e4df4485f85783f7115b1373cc2129a259ac0be4f09af"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-11-16",
+      "url_incidente": "https://discordstatus.com/incidents/5dthvyhbs866",
+      "titulo_original": "API Errors",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-5dthvyhbs866",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:29.986505+00:00",
+      "sha256_html": "6d4814a51adc3540988b4ecac43f4abeb594b6f3bde8a8ee72420333363407f6"
+    },
+    {
+      "provedor": "Discord",
+      "data_indice": "2024-11-21",
+      "url_incidente": "https://discordstatus.com/incidents/lbpysdqch672",
+      "titulo_original": "Issue preventing some bot interactions",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "discord-lbpysdqch672",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:30.991140+00:00",
+      "sha256_html": "103c6a69f64a1ddc9a6b002b88d96b376c6099d84896c73774b96a3689257110"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-02-02",
+      "url_incidente": "https://www.githubstatus.com/incidents/fz1bdbw24y81",
+      "titulo_original": "Incident with GitHub Actions, Codespaces, Issues, and Pull Requests",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-fz1bdbw24y81",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:32.299488+00:00",
+      "sha256_html": "b9dc60e7467b96670849b247134cc5c54b3e4cac520821302670382686b6a8b1"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-03-09",
+      "url_incidente": "https://www.githubstatus.com/incidents/xdzs70gjthls",
+      "titulo_original": "Incident with Slack Integration",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-xdzs70gjthls",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:33.372411+00:00",
+      "sha256_html": "d503c0db2b323ea10d4c9b8975efb831dc86188d77a72503480ab4f28c6626e4"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-03-29",
+      "url_incidente": "https://www.githubstatus.com/incidents/3nrmdrmgqxp3",
+      "titulo_original": "Incident with GitHub Actions",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-3nrmdrmgqxp3",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:34.422502+00:00",
+      "sha256_html": "4619e900acde04848133f412bb9e65f787d0e616a8a75827886436fc87145f00"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-04-01",
+      "url_incidente": "https://www.githubstatus.com/incidents/41p5nmg9pc82",
+      "titulo_original": "Incident with Codespaces",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-41p5nmg9pc82",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:35.465112+00:00",
+      "sha256_html": "6b41c465ca57d3eb28d9586d8fc8bfab8b4209bb1aa91e980596b9a952e7120b"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-05-20",
+      "url_incidente": "https://www.githubstatus.com/incidents/gcqz5grcs4z6",
+      "titulo_original": "Incident with GitHub Packages and GitHub Pages",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-gcqz5grcs4z6",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:36.562775+00:00",
+      "sha256_html": "17ecbb0d5ec82324dc074940222b9f967383e9323a94bc8945828ab4b139b5a6"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-05-27",
+      "url_incidente": "https://www.githubstatus.com/incidents/yyj2cdqdjbhk",
+      "titulo_original": "Incident with API Requests",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-yyj2cdqdjbhk",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:37.801274+00:00",
+      "sha256_html": "b705bad521e338d7f36ffcb23e23aa4ce7e7bfe4cc252709a7b8a37c42c4c26e"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-05-27",
+      "url_incidente": "https://www.githubstatus.com/incidents/zhtplv7zd052",
+      "titulo_original": "Incident with GitHub Actions, API Requests, Codespaces, Git Operations, Issues, GitHub Packages, GitHub Pages, Pull Requests, and Webhooks",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-zhtplv7zd052",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:38.876328+00:00",
+      "sha256_html": "2f08e656bf0031bc33826e1a4d731e829e989fcf39ef2278c5f49f891f0f0307"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-06-01",
+      "url_incidente": "https://www.githubstatus.com/incidents/8xxms3q3qzgp",
+      "titulo_original": "Incident with GitHub Actions",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-8xxms3q3qzgp",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:39.985478+00:00",
+      "sha256_html": "cd4d0a52488e49298265abcf3e2132e0aa9a2046ad454c36a2ac295d8c63525a"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-06-21",
+      "url_incidente": "https://www.githubstatus.com/incidents/9xb0vpwcj8gj",
+      "titulo_original": "Incident with Copilot",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-9xb0vpwcj8gj",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:41.028378+00:00",
+      "sha256_html": "b9cd392190e1b5ceb44d8a31bd3678af4a7aa714d6323d77086968ea741529f1"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-06-28",
+      "url_incidente": "https://www.githubstatus.com/incidents/cmjzdp4f6m8r",
+      "titulo_original": "Incident with Codespaces",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-cmjzdp4f6m8r",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:42.226526+00:00",
+      "sha256_html": "5972d025955742d99aa078213c841128c9f209bc2507b3992504096d630419e6"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-06-29",
+      "url_incidente": "https://www.githubstatus.com/incidents/qzmhbwp7f6nn",
+      "titulo_original": "Incident with GitHub Actions, API Requests, Codespaces, Git Operations, GitHub Packages, and GitHub Pages",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-qzmhbwp7f6nn",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:43.291907+00:00",
+      "sha256_html": "46ce5d04e3455f74c205c38e595dcfaf2e19b7b22514cfc09336801d5f052fab"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-08-29",
+      "url_incidente": "https://www.githubstatus.com/incidents/hjxtlk3fvr09",
+      "titulo_original": "Incident with Codespaces",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-hjxtlk3fvr09",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:44.329526+00:00",
+      "sha256_html": "78f6ab0cb738090af855f4840411e8e93c458738af7abcaacd2dac34c9872fa1"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-09-28",
+      "url_incidente": "https://www.githubstatus.com/incidents/m574010k9c5l",
+      "titulo_original": "Incident with Codespaces",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-m574010k9c5l",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:45.445943+00:00",
+      "sha256_html": "1145c97ae50283632e48a0fe07fd95f55b193a71dfe4f53d9a13387a2d67e1ac"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-10-05",
+      "url_incidente": "https://www.githubstatus.com/incidents/r5zfm12w4mbb",
+      "titulo_original": "Incident with Actions",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-r5zfm12w4mbb",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:46.546211+00:00",
+      "sha256_html": "67d5ddeadc5efab5c02b38367ba3446e03db2741b4c8edf5280d5b7d1a578a4c"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-10-12",
+      "url_incidente": "https://www.githubstatus.com/incidents/7hfyz8mjg663",
+      "titulo_original": "Incident with Codespaces",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-7hfyz8mjg663",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:47.664289+00:00",
+      "sha256_html": "807007568560638b80541e02a18cd45633514802e55d79d08b57f14e4a15fa84"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-10-13",
+      "url_incidente": "https://www.githubstatus.com/incidents/298l2r792bl7",
+      "titulo_original": "Incident with Issues",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-298l2r792bl7",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:48.805543+00:00",
+      "sha256_html": "7ba1b270587e48274d1be3c319fe55b1a5c7d875eaf2e9941b48841db841496d"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-10-26",
+      "url_incidente": "https://www.githubstatus.com/incidents/qd7z2cytghrd",
+      "titulo_original": "Incident with Codespaces and Issues",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-qd7z2cytghrd",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:49.878113+00:00",
+      "sha256_html": "6b078a84460687c71023298059d106c82b48e1e16d3f2e5badce7667791b0f18"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-11-03",
+      "url_incidente": "https://www.githubstatus.com/incidents/zbr492f1vzcy",
+      "titulo_original": "Incident with Actions",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-zbr492f1vzcy",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:51.023652+00:00",
+      "sha256_html": "55d06229738d4b8011a9e8936fa28d2d26ed5da33741f17d5c6a767e91c60b93"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2022-11-25",
+      "url_incidente": "https://www.githubstatus.com/incidents/ljwdk6qml8z8",
+      "titulo_original": "Incident with Packages and Pages",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-ljwdk6qml8z8",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:52.106167+00:00",
+      "sha256_html": "7a9498a85c02477a58adf46b54a8aee5c3ed054d7824184ea3c9725d0461addc"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-01-30",
+      "url_incidente": "https://www.githubstatus.com/incidents/zf2tk6x40gmh",
+      "titulo_original": "Incident with Packages and Pages",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-zf2tk6x40gmh",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:53.173202+00:00",
+      "sha256_html": "7280c166602a6ee6143349f59253d0d0c21d0d36585316c6fc76a89b7e7bf2b7"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-02-18",
+      "url_incidente": "https://www.githubstatus.com/incidents/t2xwk9mz56f4",
+      "titulo_original": "Incident with Actions, API Requests, code-scanning, Codespaces, Issues, orgs, Packages, Pages, Pull Requests, repositories, teams and Webhooks",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-t2xwk9mz56f4",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:54.355880+00:00",
+      "sha256_html": "a54fd0393b4039019138d0510860f99a4f23c323fd8981167361af8e0a922ca1"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-02-28",
+      "url_incidente": "https://www.githubstatus.com/incidents/d6f6kjk81v33",
+      "titulo_original": "Incident with Actions and Codespaces",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-d6f6kjk81v33",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:55.407278+00:00",
+      "sha256_html": "ff4e79c7292e77f00e7f4d16a9f155d7db55978f7f09a44c84a23dbde43b3bd1"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-03-01",
+      "url_incidente": "https://www.githubstatus.com/incidents/bypf7bqdh4g0",
+      "titulo_original": "Incident with Packages and Pages",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-bypf7bqdh4g0",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:56.504806+00:00",
+      "sha256_html": "7394f92ec2be933b612b2726947cfcee1bdcaba65a34aefc7f6b39e491c6f160"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-03-02",
+      "url_incidente": "https://www.githubstatus.com/incidents/qfby3shb6r3w",
+      "titulo_original": "Incident with Actions and Pages",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-qfby3shb6r3w",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:57.608702+00:00",
+      "sha256_html": "407f29c447634b3897be8939fe8165fca9f6056bee5fb33d748cb610e4c721ae"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-03-15",
+      "url_incidente": "https://www.githubstatus.com/incidents/ybnn77s3lyf8",
+      "titulo_original": "Incident with Actions, Packages and Pages",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-ybnn77s3lyf8",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:58.676158+00:00",
+      "sha256_html": "4767af860316427bcfa4583d0b1f5faa9bd7ad7960e98e9d2030a6265ed24e0a"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-03-27",
+      "url_incidente": "https://www.githubstatus.com/incidents/52z0j6phhnjs",
+      "titulo_original": "Incident with Actions, API Requests, Codespaces, Git Operations, Issues, Pages and Pull Requests",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-52z0j6phhnjs",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:44:59.789775+00:00",
+      "sha256_html": "94746050ef919b49546102b7d524590dda3c0df4deb3fec1d9205a4952f9adbf"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-03-29",
+      "url_incidente": "https://www.githubstatus.com/incidents/z3c6q056q332",
+      "titulo_original": "Incident with Actions, Codespaces and Pages",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-z3c6q056q332",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:01.233409+00:00",
+      "sha256_html": "1d414623325871c1d6ec2ba00c058d3987a081ed9c8399232f997244a0bb6cbf"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-04-18",
+      "url_incidente": "https://www.githubstatus.com/incidents/k1qts16jgtcp",
+      "titulo_original": "Incident with Git Operations, Issues and Pull Requests",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-k1qts16jgtcp",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:02.785243+00:00",
+      "sha256_html": "04e5f773d307393970e4b313a394e122587356d491139a830bbe3f1b9b9439bb"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-04-25",
+      "url_incidente": "https://www.githubstatus.com/incidents/y9cw6kf9pn72",
+      "titulo_original": "Incident with Copilot",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-y9cw6kf9pn72",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:03.927404+00:00",
+      "sha256_html": "dd02143403c89ffcc7e02fd56454f5c3d4533bacaf84330c54f084a056ddc1c4"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-04-27",
+      "url_incidente": "https://www.githubstatus.com/incidents/vsc464zj7gv4",
+      "titulo_original": "Incident with Packages",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-vsc464zj7gv4",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:05.101664+00:00",
+      "sha256_html": "fe4ac44ee33be3e0338c3eb6b9022bf06d6b26e082e3be159910645bdcf811c5"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-04-28",
+      "url_incidente": "https://www.githubstatus.com/incidents/5h6hwm15zt11",
+      "titulo_original": "Incident with Codespaces",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-5h6hwm15zt11",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:06.399411+00:00",
+      "sha256_html": "8e12b6570318b7d0780cce3c77edf9cd2a48bcdace99c1e69ba40a9a0fe5d424"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-05-04",
+      "url_incidente": "https://www.githubstatus.com/incidents/c2jg911dtkjb",
+      "titulo_original": "Incident with Actions, API Requests, Codespaces, Copilot, Git Operations, Issues, Pages, Pull Requests and Webhooks",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-c2jg911dtkjb",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:07.236310+00:00",
+      "sha256_html": "ad30b0b46ec42b5a56e5935587b3bc8499fb0f896b30cabac19c856fa3fd9c32"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-05-09",
+      "url_incidente": "https://www.githubstatus.com/incidents/f0mhbz9xn497",
+      "titulo_original": "Incident with Actions, API Requests, Codespaces, Git Operations, Issues, Pages, Pull Requests and Webhooks",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-f0mhbz9xn497",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:08.235883+00:00",
+      "sha256_html": "6307782bc8b4d852e430e30afd22bc8cfd8153ba652cfc093d419b8dde4639a9"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-05-16",
+      "url_incidente": "https://www.githubstatus.com/incidents/v2xjymn61dv8",
+      "titulo_original": "Incident with Actions, API Requests, Codespaces, Git Operations, Issues, Pages and Pull Requests",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-v2xjymn61dv8",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:09.381357+00:00",
+      "sha256_html": "ec3f7bffe5cf9ca66b8ae3d4dfa6aa4d1d62925604296b810c58d9f62fe8814e"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-06-07",
+      "url_incidente": "https://www.githubstatus.com/incidents/1g1gkh0qpyvs",
+      "titulo_original": "Incident with Actions, Pull Requests and Webhooks",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-1g1gkh0qpyvs",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:10.371131+00:00",
+      "sha256_html": "6696fa4ceacf0b04f55d284004ea529e0c76d67535594838c19c5ca31b1356d2"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-06-29",
+      "url_incidente": "https://www.githubstatus.com/incidents/gqx5l06jjxhp",
+      "titulo_original": "Incident On 2023-06-29",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "github-gqx5l06jjxhp",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:11.462572+00:00",
+      "sha256_html": "add3441e6508123015dc341f78012a29e8b4b95d45934d28d7926763c9fc8fd0"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-09-05",
+      "url_incidente": "https://www.githubstatus.com/incidents/smdz34v7j8q0",
+      "titulo_original": "Incident with Actions, Pages, Pull Requests, Codespaces, API Requests, Issues, Webhooks and Packages",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-smdz34v7j8q0",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:12.551141+00:00",
+      "sha256_html": "bd9f0bb0549ca5a66b505c51affd2a633df26738d6d0896ffb777245e83e22a0"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-09-19",
+      "url_incidente": "https://www.githubstatus.com/incidents/zjchv3zvfg50",
+      "titulo_original": "Incident with Issues, API Requests and Git Operations",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-zjchv3zvfg50",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:13.723165+00:00",
+      "sha256_html": "da540d6831c455f25dc99094041079ddfe594cf3a1a42d4f85e63daed56a5615"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-10-17",
+      "url_incidente": "https://www.githubstatus.com/incidents/gkrfrz6r7flc",
+      "titulo_original": "Incident with Codespaces",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-gkrfrz6r7flc",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:14.785645+00:00",
+      "sha256_html": "5e4ae9658303299eb9f1f4d2792a32a095cb0421bf153b9f6d9c3603c0893fb2"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-11-03",
+      "url_incidente": "https://www.githubstatus.com/incidents/xb30mby9fs5x",
+      "titulo_original": "Incident with Git Operations, Issues, Pull Requests, Actions, API Requests, Codespaces, Packages, Pages and Webhooks",
+      "impacto_indice": "major",
+      "decisao": "desdobrado_em_dois_episodios",
+      "ids_episodios": [
+        "github-xb30mby9fs5x-autorizacao",
+        "github-xb30mby9fs5x-slack"
+      ],
+      "justificativa": "O pós-incidente declara expressamente que a falha de autorização e o incidente Slack não têm relação.",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:15.905398+00:00",
+      "sha256_html": "e77a10b8cc442be57a611722ed5f8d5dd00e078a40733f85042f035f165cbe7d"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-12-27",
+      "url_incidente": "https://www.githubstatus.com/incidents/rp7669f45fjw",
+      "titulo_original": "Incident with Codespaces",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-rp7669f45fjw",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:16.939830+00:00",
+      "sha256_html": "f5bbe8fe21dd5cf6b810fbfd2f60ac282af8872417878101c5889eaa49ac58af"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2023-12-28",
+      "url_incidente": "https://www.githubstatus.com/incidents/lt4kyp4tgx45",
+      "titulo_original": "We are investigating reports of degraded performance.",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-lt4kyp4tgx45",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:18.014499+00:00",
+      "sha256_html": "e762ac27b4414d1671729146308ee9dcd892c57e60a544d7a92dae64485e604a"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-01-09",
+      "url_incidente": "https://www.githubstatus.com/incidents/pxg3dz4yg7lp",
+      "titulo_original": "Incident with Issues, API Requests, Pull Requests, Actions, Pages, Git Operations, Webhooks, Packages and Codespaces",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-pxg3dz4yg7lp",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:19.351264+00:00",
+      "sha256_html": "a63a09fb80c243c240879ed9ac745b17ad46027fa48446158be813429a3fc0ad"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-01-21",
+      "url_incidente": "https://www.githubstatus.com/incidents/7ck5966p1073",
+      "titulo_original": "Incident with Codespaces",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-7ck5966p1073",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:20.298414+00:00",
+      "sha256_html": "ebfb8816b2906cd58620af55a97109b6d9527b005a6e9e9c966f23bff104def9"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-01-23",
+      "url_incidente": "https://www.githubstatus.com/incidents/bsk6hmj0d7nv",
+      "titulo_original": "We are investigating reports of degraded performance.",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-bsk6hmj0d7nv",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:21.313675+00:00",
+      "sha256_html": "0d619dd1b9775dda6f223c2e96c0c6fc5489f40dcae58d312a3fef1b4ce82851"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-01-31",
+      "url_incidente": "https://www.githubstatus.com/incidents/5y8b8lsqbbyq",
+      "titulo_original": "We are investigating reports of degraded performance.",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-5y8b8lsqbbyq",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:22.447296+00:00",
+      "sha256_html": "1cd42bde18116bea857e0cbef9d0265a1ad83ae1e0e5cc62b67499592742141d"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-02-26",
+      "url_incidente": "https://www.githubstatus.com/incidents/78qz8zwhx9tj",
+      "titulo_original": "Incident with Webhooks, Actions, Pull Requests and Issues",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-78qz8zwhx9tj",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:23.606839+00:00",
+      "sha256_html": "6aa3fec6f69bc3122f2b6538b25a206a10002d7406557ce5b85a722c8dc5f1d4"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-02-26",
+      "url_incidente": "https://www.githubstatus.com/incidents/f9ntcnd3fdvs",
+      "titulo_original": "We are investigating reports of degraded performance.",
+      "impacto_indice": "major",
+      "decisao": "excluido_da_base_de_disponibilidade",
+      "justificativa": "O pós-incidente afirma que os alarmes vieram de um ambiente de testes indevidamente incluído nas métricas e que não houve impacto real em clientes de Packages.",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:24.532698+00:00",
+      "sha256_html": "e854aecc3227f2b143adfa5188206fe050d377bacc36a381b6cbcd2cdc76fec2"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-03-11",
+      "url_incidente": "https://www.githubstatus.com/incidents/fr6fgvdn41sw",
+      "titulo_original": "Incident with API Requests, Git Operations, Webhooks and Copilot",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-fr6fgvdn41sw",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:25.810151+00:00",
+      "sha256_html": "f1e4aabe4e6b0f0eba199be8ee363b8dc803a28bad64821cc3921d1875c33a1d"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-03-15",
+      "url_incidente": "https://www.githubstatus.com/incidents/9ym5p2sg6w5v",
+      "titulo_original": "Incident with Codespaces and API Requests",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-9ym5p2sg6w5v",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:26.846529+00:00",
+      "sha256_html": "43658d3cd0638a85010b17105c7c71a567ace6aeb20935726ea6f748fb9329ae"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-04-05",
+      "url_incidente": "https://www.githubstatus.com/incidents/5ly0psff2s5d",
+      "titulo_original": "Incident with Pages, Actions, Codespaces, API Requests, Issues and Pull Requests",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-5ly0psff2s5d",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:28.011384+00:00",
+      "sha256_html": "f56dbb4f2685067c647568748cdc97c78c356271cfd110c892506672b0dcb8a7"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-04-05",
+      "url_incidente": "https://www.githubstatus.com/incidents/syg5c6b5ls76",
+      "titulo_original": "We are investigating reports of degraded performance.",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-syg5c6b5ls76",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:29.023121+00:00",
+      "sha256_html": "94a54ad7dfe8313ffdcca508d95845667f4a6ce947e14979470eefc3c214438d"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-04-10",
+      "url_incidente": "https://www.githubstatus.com/incidents/9zq8p50p7tkh",
+      "titulo_original": "Incident with Git Operations, API Requests, Actions, Pages, Issues and Copilot",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-9zq8p50p7tkh",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:30.199968+00:00",
+      "sha256_html": "b1028f02a7d971c625f414e4f954d765f3d85515e67179aa50d83fe7c1108000"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-04-10",
+      "url_incidente": "https://www.githubstatus.com/incidents/k7bc8pkxpmbp",
+      "titulo_original": "Incident with Issues and Pull Requests",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-k7bc8pkxpmbp",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:31.217404+00:00",
+      "sha256_html": "8f7c8d85c4580403e58231517a3e16f7306704679eabf6e61d2a52b2a7561613"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-04-14",
+      "url_incidente": "https://www.githubstatus.com/incidents/b6f4j9ljz9r6",
+      "titulo_original": "We are investigating reports of degraded performance.",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-b6f4j9ljz9r6",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:32.253461+00:00",
+      "sha256_html": "1a2d7b102cd5c97755c1ba78259217c811f6518cb4edd03c49489dd0d33cd6c1"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-06-05",
+      "url_incidente": "https://www.githubstatus.com/incidents/9zxft4pnrhbt",
+      "titulo_original": "Incident with Issues",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-9zxft4pnrhbt",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:33.398257+00:00",
+      "sha256_html": "a3c4ab6571b41448e51d153f46417f008b41de15f3e5346f3f1181ff642475f5"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-06-27",
+      "url_incidente": "https://www.githubstatus.com/incidents/538zgs80s3zg",
+      "titulo_original": "Disruption with GitHub services",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-538zgs80s3zg",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:34.555278+00:00",
+      "sha256_html": "f65a5a16cfa9491ad9bd8da527e824bd644fa33e3bdf09c19542981c04929010"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-07-05",
+      "url_incidente": "https://www.githubstatus.com/incidents/5yx1d67vq9hg",
+      "titulo_original": "Incident with Webhooks and Actions",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-5yx1d67vq9hg",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:35.708326+00:00",
+      "sha256_html": "49b7fdbbc7e90c609899d3f9ca1f73ed50187d862015be0fb4f68edffb386ed1"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-07-13",
+      "url_incidente": "https://www.githubstatus.com/incidents/3483v9fw5pm3",
+      "titulo_original": "Incident with Copilot",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-3483v9fw5pm3",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:36.816344+00:00",
+      "sha256_html": "4b484274b1933ffad78598abb5cb22a55ffdee3b16af00d888da77508d8db0e3"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-07-16",
+      "url_incidente": "https://www.githubstatus.com/incidents/p55k2jdgsrgc",
+      "titulo_original": "Disruption with some GitHub services",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-p55k2jdgsrgc",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:38.006718+00:00",
+      "sha256_html": "8459b7fa56aef1926281d536d7340e9876373d922f0c2fe104e0ca54f0633ed6"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-08-14",
+      "url_incidente": "https://www.githubstatus.com/incidents/kz4khcgdsfdv",
+      "titulo_original": "All GitHub services are experiencing significant disruptions",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-kz4khcgdsfdv",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:39.221542+00:00",
+      "sha256_html": "b95a951c730d7a1d09421db8fa1b78bcbd700233f75cb952f6d1977bf959b92e"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-09-16",
+      "url_incidente": "https://www.githubstatus.com/incidents/69sb0f8lydp4",
+      "titulo_original": "Incident with Pages and Actions",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-69sb0f8lydp4",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:40.266741+00:00",
+      "sha256_html": "1782b6d4ee17e1c4cc565a8d37cda631e87674071beff191f57058037cac4707"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-09-24",
+      "url_incidente": "https://www.githubstatus.com/incidents/2dxdzc3fdgdx",
+      "titulo_original": "Incident with Codespaces start and creation",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-2dxdzc3fdgdx",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:41.360226+00:00",
+      "sha256_html": "c1335ab439ce5601005e6b9a2ec456c1d6d9c87091e72d42ba42eb334d2139f7"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-09-30",
+      "url_incidente": "https://www.githubstatus.com/incidents/bdzwt47fwg51",
+      "titulo_original": "Incident with Codespaces",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-bdzwt47fwg51",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:42.438329+00:00",
+      "sha256_html": "224014b46c7ac21e84974bf8aa0297009b7bba0c19f6eec2bcea3fe0e1709b40"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-10-11",
+      "url_incidente": "https://www.githubstatus.com/incidents/myvz2tsj2dh8",
+      "titulo_original": "Disruption with some GitHub services",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-myvz2tsj2dh8",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:43.546779+00:00",
+      "sha256_html": "fdbfca5a377df0a488a47243c310fa10721ca525b031c2a7d2bac2092a2d21b5"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-11-19",
+      "url_incidente": "https://www.githubstatus.com/incidents/b85tj3x6n4vz",
+      "titulo_original": "Disruption with some GitHub services",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-b85tj3x6n4vz",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:44.645763+00:00",
+      "sha256_html": "57678fb8b1f8e0c02634d7067c7159666ddba96144f148589600d13727bd0667"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-12-17",
+      "url_incidente": "https://www.githubstatus.com/incidents/fnq063tqh7cc",
+      "titulo_original": "Live updates on pages not loading reliably",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-fnq063tqh7cc",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:45.713047+00:00",
+      "sha256_html": "a7514e0f78f553176d84977ca0dcfb33e72f6478c3bd3d699ffcff5e54520691"
+    },
+    {
+      "provedor": "GitHub",
+      "data_indice": "2024-12-20",
+      "url_incidente": "https://www.githubstatus.com/incidents/5hjghvwvqztc",
+      "titulo_original": "Disruption with some GitHub services",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "github-5hjghvwvqztc",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:46.874833+00:00",
+      "sha256_html": "39bfdb3bc05bd12550be1f8cb5c81cbe02fe72abd762b119bda74924c740a102"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-01-10",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/mg8sgdq8jprb",
+      "titulo_original": "Some Cloud users getting errors during the signups",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-mg8sgdq8jprb",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:47.902238+00:00",
+      "sha256_html": "8cd64aec30c0715a3749afa55f859733f92d6306850b9bb671127fb7880ed191"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-01-19",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/5j5754ghwmsl",
+      "titulo_original": "Jira Cloud failing with Redux Devtools extension enabled",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-5j5754ghwmsl",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:49.073956+00:00",
+      "sha256_html": "fc99aa013f11d7548ae115c55c0eaf528a1752d18f5d78509085130281d6a4a2"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-03-09",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/40l7vdrhcrk8",
+      "titulo_original": "Intermittent errors for some Jira Cloud customers",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-40l7vdrhcrk8",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:50.117519+00:00",
+      "sha256_html": "28d34ce58cead51b3eed35c45071b9741c1d15baf8c151bd35bcdd3f47794b91"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-03-31",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/49nlklgyqvr2",
+      "titulo_original": "JWM, JSM, JSW users do not receiving mobile notifications via iOS App",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-49nlklgyqvr2",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:51.300295+00:00",
+      "sha256_html": "e7d3bd1d1d34c456f6147919535b177b08affde1bab4072ed06ec22e8551f904"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-05-23",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/ddxtr8634kjp",
+      "titulo_original": "Jira Automation is unavailable",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-ddxtr8634kjp",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:52.287522+00:00",
+      "sha256_html": "28adb3ca6db66291d953c7a78834177957874e6651129032b34c020f8b783259"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-05-26",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/ddg45kc467nt",
+      "titulo_original": "admin.atlassian.com is not accessible",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-ddg45kc467nt",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:53.334463+00:00",
+      "sha256_html": "25c821cd7fecdad775187177e4751e3c502a60d7c5fad4a692c2654eef9f61c7"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-05-26",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/8n801jklt78c",
+      "titulo_original": "Some Atlassian and Marketplace app features are intermittently failing due to an underlying platform issue",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-8n801jklt78c",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:54.529722+00:00",
+      "sha256_html": "a89cd7de5dd794512164cff8496101acee7c6ec814b4fe4f2df9d4785495029c"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-06-02",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/rr4l7pm7m4rh",
+      "titulo_original": "Blank page when viewing the filters, dashboards, and accessing People page in a company-managed project configuration",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-rr4l7pm7m4rh",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:55.637343+00:00",
+      "sha256_html": "cd1b07c1a9bb245ab5406948629796029ed13a4bfe19e3fd20fd594894122dc1"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-06-23",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/0m3mhynf49tq",
+      "titulo_original": "Issues with incoming mail handlers duplicating",
+      "impacto_indice": "major",
+      "decisao": "excluido_da_base_de_disponibilidade",
+      "justificativa": "O pós-incidente nega interrupção de serviço e documenta duplicação de issues/comentários por reprocessamento. Caso de integridade/comportamento, preservado na triagem e excluído da contagem de indisponibilidade.",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:56.752307+00:00",
+      "sha256_html": "121205b8b610cdc11d653f247c9af981e6322527fe16bc7f8d3853940a617cc5"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-07-12",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/zb5kv1l1shy5",
+      "titulo_original": "Some customers encounter errors when trying to create issues",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-zb5kv1l1shy5",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:57.825534+00:00",
+      "sha256_html": "c072a5813dd7509a711294f9925b45000a441313e5a99fdaec38c26dd65c3067"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-07-18",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/htz7jdrzj0m8",
+      "titulo_original": "Allow Access consent loop",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-htz7jdrzj0m8",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:45:58.952594+00:00",
+      "sha256_html": "0c0b506903efd688da766f0071453554583bd3cf321028bf501ae6b909faff7d"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-07-18",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/nrsh89wb3v0w",
+      "titulo_original": "Investigating",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-nrsh89wb3v0w",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:00.071264+00:00",
+      "sha256_html": "8bad0817b00d329c365f382dfd70922606da1823a718e147eb22fac26eb30472"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-07-18",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/n27m57jjspxd",
+      "titulo_original": "Some customers encounter errors when trying to create issues",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-n27m57jjspxd",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:01.195372+00:00",
+      "sha256_html": "4fe83865de1c8f01a1f468dfee3b2d953a74100a264793114c07982ad6e36907"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-08-05",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/wy4bf2vy87zw",
+      "titulo_original": "Some Jira sub-task creations failing when using custom validators",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-wy4bf2vy87zw",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:02.402451+00:00",
+      "sha256_html": "2bc946590cb0b3c50bcc67282981f4178073a2ad9767d4798459728855bc457d"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-09-06",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/n6s8h80w74td",
+      "titulo_original": "Error while creating Subtask on a ticket",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-n6s8h80w74td",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:03.338053+00:00",
+      "sha256_html": "b5fafeab960d1adff0543948f214be6a3d9fcd24b8f40f8edf0bb4c8a1711f25"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-09-27",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/z7qm00v9639m",
+      "titulo_original": "Application modules - e.g. general page - may fail to render for some Connect Apps",
+      "impacto_indice": "major",
+      "decisao": "excluido_da_base_de_disponibilidade",
+      "justificativa": "O provedor restringe o impacto a instâncias internas de beta e afirma que a mudança foi revertida antes de chegar aos clientes regulares de produção.",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:04.418708+00:00",
+      "sha256_html": "e084560687aa59fa05204a5099704bf73da4a1e05d07383a2eaf2f1c0f7c58bb"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-09-27",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/m9qm9tt2gyq1",
+      "titulo_original": "Missing panels from Issue View",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-m9qm9tt2gyq1",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:05.419669+00:00",
+      "sha256_html": "1050f8149d053e05999f23dac2d1a3887cc6c438565ee6c97c068c5ed57e3535"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-11-11",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/mx2f7cth8n7c",
+      "titulo_original": "Android users of Jira, Confluence and Opsgenie app with Compromised device check feature turned on is getting locked out of their app",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-mx2f7cth8n7c",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:06.744235+00:00",
+      "sha256_html": "59f442a640e320129ea20d9d686cfbf4043a03318439a42aca14198b7d63c22f"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-11-18",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/qkd6swdlxswh",
+      "titulo_original": "Degraded user experience in Jira issue view",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-qkd6swdlxswh",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:07.774607+00:00",
+      "sha256_html": "3ecfc7c88faaff6c8387394ee2da7ea8ac83cafa3ad1d239af6be4f4e1627692"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-11-22",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/tj9h41kd54yt",
+      "titulo_original": "Jira Cloud website outage",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-tj9h41kd54yt",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:08.999985+00:00",
+      "sha256_html": "f80e2671ed15f50d2ed0c20917fa5fc28318f5f2f05e2af68dab4e54341b5b3b"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-11-28",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/v4kh8mg0jll6",
+      "titulo_original": "HTTP 500 error when accessing Jira site.",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-v4kh8mg0jll6",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:09.962943+00:00",
+      "sha256_html": "e78664728bf927e739add002233f9d524d14356859b84ff6ef6ce6612e29c365"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-12-16",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/hr06yz6j3x8n",
+      "titulo_original": "Media platform issue affecting multiple features",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-hr06yz6j3x8n",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:11.012575+00:00",
+      "sha256_html": "e7c213407a9ce8c0eb3f70defdba83ea40ef8c5c9a41a032423cd7b1956aa54d"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2022-12-19",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/9llfh7vchqp5",
+      "titulo_original": "Errors when deactivating managed accounts for Atlassian Access customers",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-9llfh7vchqp5",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:12.176208+00:00",
+      "sha256_html": "1a2a458a0745c0fe5f607ac1109f1b61ae86e3ee4dc228b21569d5f3a7fcd044"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-02-10",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/fmq4zlnzyqqw",
+      "titulo_original": "Inability to create issues for CMP projects",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-fmq4zlnzyqqw",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:13.252946+00:00",
+      "sha256_html": "0120d1d09c2eb0a811679df004242a61b3e777128d6ab296e7a0c8b87c579366"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-02-10",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/8zghbhgzwkh2",
+      "titulo_original": "Partial outage with Incoming Mail feature",
+      "impacto_indice": "major",
+      "decisao": "excluido_da_base_de_disponibilidade",
+      "justificativa": "Após a investigação, o provedor afirma que não houve impacto em clientes finais do Incoming Mail.",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:14.368408+00:00",
+      "sha256_html": "4ef027944a6f2683df89cb3cf0dd3b8775f491b4185f5e1dae1576cbd09e855e"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-02-16",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/bkdmq32rf5kg",
+      "titulo_original": "Site outage and access slowness",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-bkdmq32rf5kg",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:15.443638+00:00",
+      "sha256_html": "1c0725a2dca8a2fdf0c367971d14a2c9800a9d2d2a5604a85756d5b6b35f14c8"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-02-19",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/m6wd2h8rl3qf",
+      "titulo_original": "Unable to perform backup",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-m6wd2h8rl3qf",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:16.569080+00:00",
+      "sha256_html": "962ffa8b60ef2b3befb7a0f7c990017458dac7b4105e32ebe891c7eef296d512"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-03-06",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/w9bdy401x5xh",
+      "titulo_original": "Unable to start or complete sprint due to 'Internal Server Error'",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-w9bdy401x5xh",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:17.642964+00:00",
+      "sha256_html": "efd81614b7dac34543f0b7ec6c79a3ade67db2094b259f22bee869bf8c4261a4"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-03-20",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/jz02836pc5s8",
+      "titulo_original": "Elevated Internal Server Errors 500 for some tenants",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-jz02836pc5s8",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:18.720009+00:00",
+      "sha256_html": "e2563ac840c7b62bef9262e33deeb2a2627a12f9211f23bb43b61687eb3f8757"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-04-26",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/j6ys8yh73r6h",
+      "titulo_original": "Jira and Confluence Signup Failures",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-j6ys8yh73r6h",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:19.851656+00:00",
+      "sha256_html": "34a999c3062ebcaf8400f484ccd062dad54a2fda7ca286ac16a0475c806f9d33"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-05-15",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/b7ch86y0850g",
+      "titulo_original": "Media capabilities degraded",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-b7ch86y0850g",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:20.927836+00:00",
+      "sha256_html": "837ad4a2d497213eb8be388693c1a1840d396aeaf73c54b91bdd0098568eecae"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-05-22",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/qhw1jvsg3zl7",
+      "titulo_original": "Left side navigation error",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-qhw1jvsg3zl7",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:21.987361+00:00",
+      "sha256_html": "814516ab196cc309843dbc21eff92e15ce0af10501352be226dd5b5fec6d831e"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-05-29",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/0xf111gqp3n7",
+      "titulo_original": "Unable to rank issues by drag and drop in backlog",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-0xf111gqp3n7",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:23.162587+00:00",
+      "sha256_html": "d073c7ebb980f7d40a2547878714d1b12ca2aad86c4b0a9d3e2888d9874108c9"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-05-30",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/2wywflq010m9",
+      "titulo_original": "Unable to rank issues by drag and drop in backlog",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-2wywflq010m9",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:24.345746+00:00",
+      "sha256_html": "741c6c5362fdd3b068e81b2284b758acc334173c68e13e0bb4fbfab1a37b2cc2"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-06-01",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/ynw94kzp71r3",
+      "titulo_original": "Some pages are not loading for projects in Jira software",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-ynw94kzp71r3",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:25.371230+00:00",
+      "sha256_html": "9ea57e3200752797fa0441fc8853399ea8e5d839a64665ed78f548e172577395"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-06-02",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/qmgv26v06gtm",
+      "titulo_original": "Jira projects are not being accessible",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-qmgv26v06gtm",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:26.486972+00:00",
+      "sha256_html": "a3e9bf9f4cd7142039713e5a9d02ad0c88d0889f1f05f9624c08f6772e2508a4"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-06-13",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/g84s6dz9frd0",
+      "titulo_original": "Automations and rules issue",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-g84s6dz9frd0",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:27.545006+00:00",
+      "sha256_html": "b778ffff58c0e078fb336da0919d7aada244979c0f8dba7918fd9420585f4e0f"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-06-13",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/yrv286qyldpr",
+      "titulo_original": "Issues in new product activations, user management and user imports",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-yrv286qyldpr",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:28.699093+00:00",
+      "sha256_html": "4464e87885f775514b5a4daa1f2c097aae87b3d35999b0da71db5e441f724275"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-07-06",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/kgq484ssj224",
+      "titulo_original": "Intermittent errors during login for some customers",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-kgq484ssj224",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:29.823386+00:00",
+      "sha256_html": "2bd03af6c33b616b849cd86f3984d73b906f088b608a1d4963f3da1f99989415"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-08-10",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/324jpl49wvqt",
+      "titulo_original": "Reports of Lost Permissions for Google-Synced Groups",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-324jpl49wvqt",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:30.828411+00:00",
+      "sha256_html": "25610d6bf1e89982c0404277d97d849aeb585602dd56e9b112ba68923aecc888"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-08-15",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/gt1rv2vs56yx",
+      "titulo_original": "Google Workspace integration causing group deletion from Atlassian",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-gt1rv2vs56yx",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:31.942682+00:00",
+      "sha256_html": "cd50ae5352427a12280b80530fa4268a35864134ed1b969bf54a876218a13232"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-08-22",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/q0qf58v56hgg",
+      "titulo_original": "Small cohort of customers are unable to access JSW/JWM/JSM/JPD",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-q0qf58v56hgg",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:33.036157+00:00",
+      "sha256_html": "eec99c4aa668bf3d77ee7803ac122def52bc608cef4edfea6fd811fe4744c1e7"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-08-24",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/b2mvc4m0cbp4",
+      "titulo_original": "Media outage affecting multiple Atlassian services",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-b2mvc4m0cbp4",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:34.083440+00:00",
+      "sha256_html": "5bbecdce5ed2e1f1e32c5d1f5b44670734cd2b928cec60d56d979ee854f557fc"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-09-13",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/d6yfsxrfgwl3",
+      "titulo_original": "Atlassian Account login issues",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-d6yfsxrfgwl3",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:35.254999+00:00",
+      "sha256_html": "7c524b3438bccf536c7395b62b0e9d667a60a7a387946523b0666a93417f5527"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-09-22",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/ftvbv76d3plt",
+      "titulo_original": "Invalid child issues are shown for some parent issues",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-ftvbv76d3plt",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:36.325886+00:00",
+      "sha256_html": "7d874a541c8d487c7d8fe6c05683e05b94883c0d38373609fb28bdee289a990a"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-09-27",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/v06f88jbpxxz",
+      "titulo_original": "Outages in Cloud products for a specific region",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-v06f88jbpxxz",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:37.483087+00:00",
+      "sha256_html": "96a15d4138a5315de0dd12ff4593a9dbd656cb9c215ce1c0638f5182a0fb13c2"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2023-10-24",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/66dthj4991q8",
+      "titulo_original": "Email domain unverified",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-66dthj4991q8",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:38.599355+00:00",
+      "sha256_html": "039673819f8e3cc1a47831fa1f6c0ba9108e77d1567bee0cdab30073370b4743"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-01-18",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/z9kvvpkbngws",
+      "titulo_original": "Jira Family is unavailable across shards",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-z9kvvpkbngws",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:39.598121+00:00",
+      "sha256_html": "01c143040186d094be6a3467b85888531b237b9e4259c22b18dab3a6f1ea7d20"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-01-23",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/mcd7bb7rz0pg",
+      "titulo_original": "High number of sandboxes being suspended",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-mcd7bb7rz0pg",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:40.819065+00:00",
+      "sha256_html": "abb5b21f8468f8b920b0f316cca25161df3e4036a785b2306cf26866dddd0685"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-02-21",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/37x99g8k7nh2",
+      "titulo_original": "Increased authentication errors across multiple products",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-37x99g8k7nh2",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:41.880304+00:00",
+      "sha256_html": "4884c6ba7f407de33ac6e0510c67b7832023bda4fcf460c6c22d11f5d4f6f672"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-02-28",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/sfb8xzg080jf",
+      "titulo_original": "Issue with Automation and Connect Apps",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-sfb8xzg080jf",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:43.030990+00:00",
+      "sha256_html": "9ba1306e352e077549117a6e374ed231d278f07e460f255b5949f140293d104b"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-02-29",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/lpgsb3mm1fhn",
+      "titulo_original": "Configuration data discrepancies in automation rules",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-lpgsb3mm1fhn",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:44.115241+00:00",
+      "sha256_html": "870b8e9fde767b763a4afcd5d48313df44f6af710701c299a7a4ca7897517d81"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-03-06",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/svwnx60sfc2q",
+      "titulo_original": "Issue with incoming email handler",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-svwnx60sfc2q",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:45.177326+00:00",
+      "sha256_html": "a7e5ad7a56952478b1ed4718c9899475db2a02e9dc6b33c580e3b4adc3791c2a"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-03-20",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/1jbgfp2yyqwq",
+      "titulo_original": "Issue with creating issues and transitions",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-1jbgfp2yyqwq",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:46.281220+00:00",
+      "sha256_html": "3b5eb3f7568747e8641e12382b41df26b9ab06dff31b959ee31f5258462b4b3d"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-04-22",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/z38831vq68rz",
+      "titulo_original": "Customers unable to install apps on some sites",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-z38831vq68rz",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:47.383064+00:00",
+      "sha256_html": "a6238ba09ad80ed3c198642e73ce97e34792dfa742a67f1425e7319f8ba4bdb0"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-05-08",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/vt3n0fl2lgg9",
+      "titulo_original": "Some enterprise customers are unable to create new sites",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-vt3n0fl2lgg9",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:48.468703+00:00",
+      "sha256_html": "802546ffb9d3a491e476991b0f18467dca685ed0b7486565123f10a612b3154e"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-05-14",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/7c8832gjydnx",
+      "titulo_original": "Text fields not allowing users to type in text",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-7c8832gjydnx",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:49.609445+00:00",
+      "sha256_html": "261017de0c9b9565c37c187cd9f0231af19174d02609f609d13381362da819e4"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-05-15",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/h6rv80btf5x0",
+      "titulo_original": "Recurrence of text fields not allowing users to type in text",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-h6rv80btf5x0",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:50.713899+00:00",
+      "sha256_html": "ce02470ceb8265d2f4d11f70daceff315a043ed38474a07069ac71c062581dbc"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-06-03",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/6zvfcm26z79n",
+      "titulo_original": "Error responses across multiple Cloud products",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-6zvfcm26z79n",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:51.693261+00:00",
+      "sha256_html": "f9c4db19b39bc268c870b1dadbea294adeb79ba2a96918149a8906981e552d3b"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-06-07",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/cykb2gltss6c",
+      "titulo_original": "Jira may crash when trying to create an issue",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-cykb2gltss6c",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:52.882431+00:00",
+      "sha256_html": "83f5b44ce29eea2e379789b5214b142ebfae8613eb3b3eccbc82f7d0264fe0e4"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-06-18",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/0qnqh908519h",
+      "titulo_original": "Jira Webhooks for some tenants are not running",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-0qnqh908519h",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:54.024266+00:00",
+      "sha256_html": "b85fdf5d882fbee1502b9c5ac3812cf829063f81b383caf0ab2b15ba7976a0eb"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-07-03",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/228mh0w84zm5",
+      "titulo_original": "Some products are hard down",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-228mh0w84zm5",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:55.013611+00:00",
+      "sha256_html": "b2217fe0e1e1efdb7e37000eb447cf8c57eda18fd24ced705aed3316c5f8fb6f"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-07-10",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/flq6bdblhgg0",
+      "titulo_original": "Some users may experience delays in receiving email notifications",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-flq6bdblhgg0",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:56.169630+00:00",
+      "sha256_html": "438a5ede035c6be386bd4205148efce9758972afa9987865cf8730eeb27cdd56"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-07-22",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/psjvdglrk67v",
+      "titulo_original": "When attempting to configure an  application in Jira you are redirected to the project list",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-psjvdglrk67v",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:57.250481+00:00",
+      "sha256_html": "164b386fc8c299062bdf028650a8767e560e21595cc3f8ad09dd3a5b526419d8"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-08-19",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/2shbvgzl7ljn",
+      "titulo_original": "Jira Team managed projects, Boards & Backlogs not loading correctly",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-2shbvgzl7ljn",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:58.364610+00:00",
+      "sha256_html": "2d8e92b59609442ef4e3a49bf0bd4cf1e84345d65d767a9d144b4779831361e5"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-08-22",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/qr6wgkpkp881",
+      "titulo_original": "Atlassian Cloud login is timing out for some customers",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-qr6wgkpkp881",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:46:59.447483+00:00",
+      "sha256_html": "689799438e6e9834453291b32fd52f75a7eb2163e337d486490260a15b8f4a8d"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-08-27",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/mjqlsrycngyw",
+      "titulo_original": "View Issue capability impacting some customers",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-mjqlsrycngyw",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:00.573525+00:00",
+      "sha256_html": "d13936143394056cbfeae43f5a523d09d3928e68fd685f6c7c2cba24cd3c8814"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-08-29",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/sxp1qnv35rhf",
+      "titulo_original": "Degraded Experience",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-sxp1qnv35rhf",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:01.796575+00:00",
+      "sha256_html": "508e9071f062937b59d86a4b6566f07b053d9f4a0bb9549bfa0a17f81ce090b9"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-09-12",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/nlcd7zyblkkv",
+      "titulo_original": "Users are experiencing reCaptcha errors while signing up",
+      "impacto_indice": "critical",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-nlcd7zyblkkv",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:02.789789+00:00",
+      "sha256_html": "7286143f6d2af9e1209b30ead4f873f3213b54774242d4a6c92c81b7275da693"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-09-12",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/v5jkxyxqdqq5",
+      "titulo_original": "Issue creation failure",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-v5jkxyxqdqq5",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:03.930080+00:00",
+      "sha256_html": "9121172bc4bd5e173286b28776b783916302660e98c1f7e9004e3e7fd6029bf7"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-09-12",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/tys7fdqnxk6l",
+      "titulo_original": "Missing Automation Rules",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-tys7fdqnxk6l",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:05.031319+00:00",
+      "sha256_html": "cab055484aa580664cba98a2f10eee2f962c5f124f9cbd775de99b5b40cfa226"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-09-19",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/ktjsk8b8qgbd",
+      "titulo_original": "Left navigation panel is not visible in the JIRA issue view",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-ktjsk8b8qgbd",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:06.136176+00:00",
+      "sha256_html": "eaff3db00fdab2c7491366a8ffd82419deac1ebd09517056ab12f462b97d5d23"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-09-30",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/3zypprm2ktfl",
+      "titulo_original": "Server to Cloud and Cloud to Cloud migrations are not progressing for US-East customers",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-3zypprm2ktfl",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:07.272270+00:00",
+      "sha256_html": "eb5587cfaf94cf6104c403d842b5ae5e740846d34e5ae70e2bbb84c63d6d4570"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-10-02",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/wcs79hfp1npb",
+      "titulo_original": "Issue with dev info sync from Bitbucket and GitHub",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-wcs79hfp1npb",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:08.454312+00:00",
+      "sha256_html": "e28942a8af632703a9e0a44a19b91adbe0d86052de5edb57c3fdf7436cb916ad"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-10-03",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/lb04yjdct854",
+      "titulo_original": "Jira Plans - Inconsistencies in the UI",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-lb04yjdct854",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:09.459474+00:00",
+      "sha256_html": "35150dc62ec5a6a3751496f6f5ecc70f57bb0366bd72465eb530d756db1ac369"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-10-07",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/9kvjw6snfqrw",
+      "titulo_original": "Something went wrong error in Jira",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-9kvjw6snfqrw",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:10.483460+00:00",
+      "sha256_html": "856de41c1e4d93a9f0539ec9f95ddc9155310654e9701709bbe86ae0b5929b76"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-10-24",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/8zxkfs4twvdc",
+      "titulo_original": "Jira Migrations Failing",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-8zxkfs4twvdc",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:11.574808+00:00",
+      "sha256_html": "db2edf4b5c071b809449a7dbd89ce228a6d8c19bf7116801687eafdd3aaa4131"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-10-29",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/tstjn90zbn26",
+      "titulo_original": "Issue with Team Fields and User Picker",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-tstjn90zbn26",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:12.682222+00:00",
+      "sha256_html": "36ab2f06b1f386ea721abe674387b02ebc6271901cc8312872371b3389379596"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-11-04",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/1yqsgvhz4vng",
+      "titulo_original": "Jira responding with 500 error for some Jira customers",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-1yqsgvhz4vng",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:13.769107+00:00",
+      "sha256_html": "464914f9f10f8c7bc14368926e304b50082bcf2d5c28d08d04ca112e13605ebd"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-11-04",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/tmlz4s4j4hkl",
+      "titulo_original": "Unable to invite new users due to missing recaptcha token",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-tmlz4s4j4hkl",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:14.846430+00:00",
+      "sha256_html": "a547d261319d39af34a7c0c2b8a9d4dacc4c12a93031f207d6f0b2e1301af492"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-11-05",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/hcr9n10xyvbf",
+      "titulo_original": "Automation limits are incorrect for some Cloud customers",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-hcr9n10xyvbf",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:15.972995+00:00",
+      "sha256_html": "66fa49ac727732219a271c73e9f6a592e25f1c4b6a41ecf9b72ab4802fbb7c85"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-11-05",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/d342w8m11mkz",
+      "titulo_original": "Jira dashboards and gadgets not loading",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-d342w8m11mkz",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:17.009142+00:00",
+      "sha256_html": "96551eedc977ca38cf2a57f2d7ca487001398f322f05f4c4521e5e9a87407d7a"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-11-06",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/7kg80x2xwb0r",
+      "titulo_original": "Automation logs are not accessible and delayed",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-7kg80x2xwb0r",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:18.208454+00:00",
+      "sha256_html": "7e6117d9118a4dab562367af7dad62b24cc638261387bf1388cd028e5c08d39b"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-11-06",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/vxj4v0yrd5jt",
+      "titulo_original": "Jira migrations including AR plans are getting stuck on JCMA 1.12.10",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-vxj4v0yrd5jt",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:19.281486+00:00",
+      "sha256_html": "459fbcfbfc5d2a38c5038c1c5662a57b21e97ce6edbd168aa54ee48828c73573"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-11-28",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/g0ssjm9rr6y7",
+      "titulo_original": "Automation match() smart value with regex is not working",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-g0ssjm9rr6y7",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:20.361273+00:00",
+      "sha256_html": "df10193e06568a4db7319ab647511d488958c0f8e3c897464300f5224a485ac1"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-12-23",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/p0tnky9690qg",
+      "titulo_original": "Advanced Roadmaps displaying Something went wrong",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-p0tnky9690qg",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:21.456500+00:00",
+      "sha256_html": "0e5a8b8dd88a342999bff72cc5a55058d28f5072138d34965752a8bb18526f14"
+    },
+    {
+      "provedor": "Jira Software",
+      "data_indice": "2024-12-23",
+      "url_incidente": "https://jira-software.status.atlassian.com/incidents/lk9b693x5hpn",
+      "titulo_original": "Smart values not replaced in Automation rules with Send web request action",
+      "impacto_indice": "major",
+      "decisao": "incluido",
+      "id_episodio": "jira-software-lk9b693x5hpn",
+      "status_revisao": "revisado",
+      "consultado_em": "2026-11-22T23:47:22.585152+00:00",
+      "sha256_html": "17a3d32e30cc4bf43474fee401cbbd1eb56a95df132cc9e82cbad4256b5d2424"
+    }
+  ],
+  "cobertura_mensal": [
+    {
+      "provedor": "GitHub",
+      "mes": "2024-12",
+      "url": "https://www.githubstatus.com/history?page=8",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/5hjghvwvqztc",
+        "https://www.githubstatus.com/incidents/fnq063tqh7cc"
+      ],
+      "registros_no_indice": 8,
+      "consultado_em": "2026-11-22T23:42:56.484575+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2024-11",
+      "url": "https://www.githubstatus.com/history?page=9",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/b85tj3x6n4vz"
+      ],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:42:57.726602+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2024-10",
+      "url": "https://www.githubstatus.com/history?page=9",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/myvz2tsj2dh8"
+      ],
+      "registros_no_indice": 4,
+      "consultado_em": "2026-11-22T23:42:57.726602+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2024-09",
+      "url": "https://www.githubstatus.com/history?page=9",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/bdzwt47fwg51",
+        "https://www.githubstatus.com/incidents/2dxdzc3fdgdx",
+        "https://www.githubstatus.com/incidents/69sb0f8lydp4"
+      ],
+      "registros_no_indice": 11,
+      "consultado_em": "2026-11-22T23:42:57.726602+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2024-08",
+      "url": "https://www.githubstatus.com/history?page=10",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/kz4khcgdsfdv"
+      ],
+      "registros_no_indice": 11,
+      "consultado_em": "2026-11-22T23:42:58.725669+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2024-07",
+      "url": "https://www.githubstatus.com/history?page=10",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/p55k2jdgsrgc",
+        "https://www.githubstatus.com/incidents/3483v9fw5pm3",
+        "https://www.githubstatus.com/incidents/5yx1d67vq9hg"
+      ],
+      "registros_no_indice": 20,
+      "consultado_em": "2026-11-22T23:42:58.725669+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2024-06",
+      "url": "https://www.githubstatus.com/history?page=10",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/538zgs80s3zg",
+        "https://www.githubstatus.com/incidents/9zxft4pnrhbt"
+      ],
+      "registros_no_indice": 8,
+      "consultado_em": "2026-11-22T23:42:58.725669+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2024-05",
+      "url": "https://www.githubstatus.com/history?page=11",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 11,
+      "consultado_em": "2026-11-22T23:42:59.833832+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2024-04",
+      "url": "https://www.githubstatus.com/history?page=11",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/b6f4j9ljz9r6",
+        "https://www.githubstatus.com/incidents/9zq8p50p7tkh",
+        "https://www.githubstatus.com/incidents/k7bc8pkxpmbp",
+        "https://www.githubstatus.com/incidents/5ly0psff2s5d",
+        "https://www.githubstatus.com/incidents/syg5c6b5ls76"
+      ],
+      "registros_no_indice": 18,
+      "consultado_em": "2026-11-22T23:42:59.833832+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2024-03",
+      "url": "https://www.githubstatus.com/history?page=11",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/9ym5p2sg6w5v",
+        "https://www.githubstatus.com/incidents/fr6fgvdn41sw"
+      ],
+      "registros_no_indice": 8,
+      "consultado_em": "2026-11-22T23:42:59.833832+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2024-02",
+      "url": "https://www.githubstatus.com/history?page=12",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/f9ntcnd3fdvs",
+        "https://www.githubstatus.com/incidents/78qz8zwhx9tj"
+      ],
+      "registros_no_indice": 9,
+      "consultado_em": "2026-11-22T23:43:00.832434+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2024-01",
+      "url": "https://www.githubstatus.com/history?page=12",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/5y8b8lsqbbyq",
+        "https://www.githubstatus.com/incidents/bsk6hmj0d7nv",
+        "https://www.githubstatus.com/incidents/7ck5966p1073",
+        "https://www.githubstatus.com/incidents/pxg3dz4yg7lp"
+      ],
+      "registros_no_indice": 9,
+      "consultado_em": "2026-11-22T23:43:00.832434+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2023-12",
+      "url": "https://www.githubstatus.com/history?page=12",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/lt4kyp4tgx45",
+        "https://www.githubstatus.com/incidents/rp7669f45fjw"
+      ],
+      "registros_no_indice": 10,
+      "consultado_em": "2026-11-22T23:43:00.832434+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2023-11",
+      "url": "https://www.githubstatus.com/history?page=13",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/xb30mby9fs5x"
+      ],
+      "registros_no_indice": 9,
+      "consultado_em": "2026-11-22T23:43:01.991053+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2023-10",
+      "url": "https://www.githubstatus.com/history?page=13",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/gkrfrz6r7flc"
+      ],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:01.991053+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2023-09",
+      "url": "https://www.githubstatus.com/history?page=13",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/zjchv3zvfg50",
+        "https://www.githubstatus.com/incidents/smdz34v7j8q0"
+      ],
+      "registros_no_indice": 20,
+      "consultado_em": "2026-11-22T23:43:01.991053+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2023-08",
+      "url": "https://www.githubstatus.com/history?page=14",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 17,
+      "consultado_em": "2026-11-22T23:43:03.157783+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2023-07",
+      "url": "https://www.githubstatus.com/history?page=14",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 11,
+      "consultado_em": "2026-11-22T23:43:03.157783+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2023-06",
+      "url": "https://www.githubstatus.com/history?page=14",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/gqx5l06jjxhp",
+        "https://www.githubstatus.com/incidents/1g1gkh0qpyvs"
+      ],
+      "registros_no_indice": 13,
+      "consultado_em": "2026-11-22T23:43:03.157783+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2023-05",
+      "url": "https://www.githubstatus.com/history?page=15",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/v2xjymn61dv8",
+        "https://www.githubstatus.com/incidents/f0mhbz9xn497",
+        "https://www.githubstatus.com/incidents/c2jg911dtkjb"
+      ],
+      "registros_no_indice": 10,
+      "consultado_em": "2026-11-22T23:43:04.127472+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2023-04",
+      "url": "https://www.githubstatus.com/history?page=15",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/5h6hwm15zt11",
+        "https://www.githubstatus.com/incidents/vsc464zj7gv4",
+        "https://www.githubstatus.com/incidents/y9cw6kf9pn72",
+        "https://www.githubstatus.com/incidents/k1qts16jgtcp"
+      ],
+      "registros_no_indice": 12,
+      "consultado_em": "2026-11-22T23:43:04.127472+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2023-03",
+      "url": "https://www.githubstatus.com/history?page=15",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/z3c6q056q332",
+        "https://www.githubstatus.com/incidents/52z0j6phhnjs",
+        "https://www.githubstatus.com/incidents/ybnn77s3lyf8",
+        "https://www.githubstatus.com/incidents/qfby3shb6r3w",
+        "https://www.githubstatus.com/incidents/bypf7bqdh4g0"
+      ],
+      "registros_no_indice": 20,
+      "consultado_em": "2026-11-22T23:43:04.127472+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2023-02",
+      "url": "https://www.githubstatus.com/history?page=16",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/d6f6kjk81v33",
+        "https://www.githubstatus.com/incidents/t2xwk9mz56f4"
+      ],
+      "registros_no_indice": 19,
+      "consultado_em": "2026-11-22T23:43:05.350351+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2023-01",
+      "url": "https://www.githubstatus.com/history?page=16",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/zf2tk6x40gmh"
+      ],
+      "registros_no_indice": 17,
+      "consultado_em": "2026-11-22T23:43:05.350351+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2022-12",
+      "url": "https://www.githubstatus.com/history?page=16",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 9,
+      "consultado_em": "2026-11-22T23:43:05.350351+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2022-11",
+      "url": "https://www.githubstatus.com/history?page=17",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/ljwdk6qml8z8",
+        "https://www.githubstatus.com/incidents/zbr492f1vzcy"
+      ],
+      "registros_no_indice": 19,
+      "consultado_em": "2026-11-22T23:43:06.435884+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2022-10",
+      "url": "https://www.githubstatus.com/history?page=17",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/qd7z2cytghrd",
+        "https://www.githubstatus.com/incidents/298l2r792bl7",
+        "https://www.githubstatus.com/incidents/7hfyz8mjg663",
+        "https://www.githubstatus.com/incidents/r5zfm12w4mbb"
+      ],
+      "registros_no_indice": 17,
+      "consultado_em": "2026-11-22T23:43:06.435884+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2022-09",
+      "url": "https://www.githubstatus.com/history?page=17",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/m574010k9c5l"
+      ],
+      "registros_no_indice": 15,
+      "consultado_em": "2026-11-22T23:43:06.435884+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2022-08",
+      "url": "https://www.githubstatus.com/history?page=18",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/hjxtlk3fvr09"
+      ],
+      "registros_no_indice": 11,
+      "consultado_em": "2026-11-22T23:43:07.401186+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2022-07",
+      "url": "https://www.githubstatus.com/history?page=18",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 3,
+      "consultado_em": "2026-11-22T23:43:07.401186+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2022-06",
+      "url": "https://www.githubstatus.com/history?page=18",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/qzmhbwp7f6nn",
+        "https://www.githubstatus.com/incidents/cmjzdp4f6m8r",
+        "https://www.githubstatus.com/incidents/9xb0vpwcj8gj",
+        "https://www.githubstatus.com/incidents/8xxms3q3qzgp"
+      ],
+      "registros_no_indice": 13,
+      "consultado_em": "2026-11-22T23:43:07.401186+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2022-05",
+      "url": "https://www.githubstatus.com/history?page=19",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/zhtplv7zd052",
+        "https://www.githubstatus.com/incidents/yyj2cdqdjbhk",
+        "https://www.githubstatus.com/incidents/gcqz5grcs4z6"
+      ],
+      "registros_no_indice": 8,
+      "consultado_em": "2026-11-22T23:43:08.587729+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2022-04",
+      "url": "https://www.githubstatus.com/history?page=19",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/41p5nmg9pc82"
+      ],
+      "registros_no_indice": 8,
+      "consultado_em": "2026-11-22T23:43:08.587729+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2022-03",
+      "url": "https://www.githubstatus.com/history?page=19",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/3nrmdrmgqxp3",
+        "https://www.githubstatus.com/incidents/xdzs70gjthls"
+      ],
+      "registros_no_indice": 20,
+      "consultado_em": "2026-11-22T23:43:08.587729+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2022-02",
+      "url": "https://www.githubstatus.com/history?page=20",
+      "consultado": true,
+      "avisos": [
+        "https://www.githubstatus.com/incidents/fz1bdbw24y81"
+      ],
+      "registros_no_indice": 6,
+      "consultado_em": "2026-11-22T23:43:09.728160+00:00"
+    },
+    {
+      "provedor": "GitHub",
+      "mes": "2022-01",
+      "url": "https://www.githubstatus.com/history?page=20",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:09.728160+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2024-12",
+      "url": "https://discordstatus.com/history?page=8",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 2,
+      "consultado_em": "2026-11-22T23:43:11.815539+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2024-11",
+      "url": "https://discordstatus.com/history?page=9",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/lbpysdqch672",
+        "https://discordstatus.com/incidents/5dthvyhbs866"
+      ],
+      "registros_no_indice": 3,
+      "consultado_em": "2026-11-22T23:43:12.925330+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2024-10",
+      "url": "https://discordstatus.com/history?page=9",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/tfqyj3yyp90g",
+        "https://discordstatus.com/incidents/n255zmx3k11k"
+      ],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:12.925330+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2024-09",
+      "url": "https://discordstatus.com/history?page=9",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/q46p85t15s4t",
+        "https://discordstatus.com/incidents/k3k8z3htsmq1"
+      ],
+      "registros_no_indice": 9,
+      "consultado_em": "2026-11-22T23:43:12.925330+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2024-08",
+      "url": "https://discordstatus.com/history?page=10",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 5,
+      "consultado_em": "2026-11-22T23:43:14.065047+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2024-07",
+      "url": "https://discordstatus.com/history?page=10",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/779mthsx9zx2"
+      ],
+      "registros_no_indice": 6,
+      "consultado_em": "2026-11-22T23:43:14.065047+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2024-06",
+      "url": "https://discordstatus.com/history?page=10",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/9jsfqjk8tc47"
+      ],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:14.065047+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2024-05",
+      "url": "https://discordstatus.com/history?page=11",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/056qg48nzk74",
+        "https://discordstatus.com/incidents/4z88xmn4qxxc"
+      ],
+      "registros_no_indice": 3,
+      "consultado_em": "2026-11-22T23:43:15.086994+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2024-04",
+      "url": "https://discordstatus.com/history?page=11",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/1vlhvhz07l6q"
+      ],
+      "registros_no_indice": 4,
+      "consultado_em": "2026-11-22T23:43:15.086994+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2024-03",
+      "url": "https://discordstatus.com/history?page=11",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/hk1qfrdr4944",
+        "https://discordstatus.com/incidents/j002tth56xzr",
+        "https://discordstatus.com/incidents/v1vvlw7rvt6b"
+      ],
+      "registros_no_indice": 8,
+      "consultado_em": "2026-11-22T23:43:15.086994+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2024-02",
+      "url": "https://discordstatus.com/history?page=12",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/rq6gkjd91qnj"
+      ],
+      "registros_no_indice": 10,
+      "consultado_em": "2026-11-22T23:43:16.293985+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2024-01",
+      "url": "https://discordstatus.com/history?page=12",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/0603hv8mtk20",
+        "https://discordstatus.com/incidents/fk1j1k37l9mt"
+      ],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:16.293985+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2023-12",
+      "url": "https://discordstatus.com/history?page=12",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/yt5kcp8wlch7",
+        "https://discordstatus.com/incidents/g1wscdngpyx9"
+      ],
+      "registros_no_indice": 8,
+      "consultado_em": "2026-11-22T23:43:16.293985+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2023-11",
+      "url": "https://discordstatus.com/history?page=13",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/ftt97ph2523n",
+        "https://discordstatus.com/incidents/xv4m0q74pbqj",
+        "https://discordstatus.com/incidents/gg98mhfdl7t6"
+      ],
+      "registros_no_indice": 9,
+      "consultado_em": "2026-11-22T23:43:17.268211+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2023-10",
+      "url": "https://discordstatus.com/history?page=13",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/9mnpddv7jtl4"
+      ],
+      "registros_no_indice": 10,
+      "consultado_em": "2026-11-22T23:43:17.268211+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2023-09",
+      "url": "https://discordstatus.com/history?page=13",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/5pljbg4lrxh2",
+        "https://discordstatus.com/incidents/2mp3z17hjt6s"
+      ],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:17.268211+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2023-08",
+      "url": "https://discordstatus.com/history?page=14",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/5xr5245wwrcb"
+      ],
+      "registros_no_indice": 12,
+      "consultado_em": "2026-11-22T23:43:18.386592+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2023-07",
+      "url": "https://discordstatus.com/history?page=14",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/5lt736f2nmgw",
+        "https://discordstatus.com/incidents/2zb6fq933mhm"
+      ],
+      "registros_no_indice": 5,
+      "consultado_em": "2026-11-22T23:43:18.386592+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2023-06",
+      "url": "https://discordstatus.com/history?page=14",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/078dpkg00wcw",
+        "https://discordstatus.com/incidents/xbmd97zcdj83"
+      ],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:18.386592+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2023-05",
+      "url": "https://discordstatus.com/history?page=15",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 3,
+      "consultado_em": "2026-11-22T23:43:19.541136+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2023-04",
+      "url": "https://discordstatus.com/history?page=15",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 1,
+      "consultado_em": "2026-11-22T23:43:19.541136+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2023-03",
+      "url": "https://discordstatus.com/history?page=15",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/9b30p7184m8g"
+      ],
+      "registros_no_indice": 5,
+      "consultado_em": "2026-11-22T23:43:19.541136+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2023-02",
+      "url": "https://discordstatus.com/history?page=16",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/3hnnd9j68hgv"
+      ],
+      "registros_no_indice": 4,
+      "consultado_em": "2026-11-22T23:43:20.712432+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2023-01",
+      "url": "https://discordstatus.com/history?page=16",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 3,
+      "consultado_em": "2026-11-22T23:43:20.712432+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2022-12",
+      "url": "https://discordstatus.com/history?page=16",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/7l152w3wd5jd",
+        "https://discordstatus.com/incidents/g4sdylljnh9c",
+        "https://discordstatus.com/incidents/d854c6d1h3ps"
+      ],
+      "registros_no_indice": 12,
+      "consultado_em": "2026-11-22T23:43:20.712432+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2022-11",
+      "url": "https://discordstatus.com/history?page=17",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 3,
+      "consultado_em": "2026-11-22T23:43:21.803458+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2022-10",
+      "url": "https://discordstatus.com/history?page=17",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:21.803458+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2022-09",
+      "url": "https://discordstatus.com/history?page=17",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 9,
+      "consultado_em": "2026-11-22T23:43:21.803458+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2022-08",
+      "url": "https://discordstatus.com/history?page=18",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/p0mf6hdctp4x"
+      ],
+      "registros_no_indice": 3,
+      "consultado_em": "2026-11-22T23:43:22.966253+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2022-07",
+      "url": "https://discordstatus.com/history?page=18",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/b0978tyfv35v"
+      ],
+      "registros_no_indice": 3,
+      "consultado_em": "2026-11-22T23:43:22.966253+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2022-06",
+      "url": "https://discordstatus.com/history?page=18",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/cfghw8fhccn5",
+        "https://discordstatus.com/incidents/qnf63136d0z5"
+      ],
+      "registros_no_indice": 6,
+      "consultado_em": "2026-11-22T23:43:22.966253+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2022-05",
+      "url": "https://discordstatus.com/history?page=19",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 3,
+      "consultado_em": "2026-11-22T23:43:23.947837+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2022-04",
+      "url": "https://discordstatus.com/history?page=19",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/zrbh2611vdwk"
+      ],
+      "registros_no_indice": 6,
+      "consultado_em": "2026-11-22T23:43:23.947837+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2022-03",
+      "url": "https://discordstatus.com/history?page=19",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/hf9g6054hg20",
+        "https://discordstatus.com/incidents/cjdx9txnrv03",
+        "https://discordstatus.com/incidents/qtrlftgt2q1y"
+      ],
+      "registros_no_indice": 9,
+      "consultado_em": "2026-11-22T23:43:23.947837+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2022-02",
+      "url": "https://discordstatus.com/history?page=20",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/rn7lfvwzvzvh"
+      ],
+      "registros_no_indice": 4,
+      "consultado_em": "2026-11-22T23:43:25.102570+00:00"
+    },
+    {
+      "provedor": "Discord",
+      "mes": "2022-01",
+      "url": "https://discordstatus.com/history?page=20",
+      "consultado": true,
+      "avisos": [
+        "https://discordstatus.com/incidents/pllv57603svq",
+        "https://discordstatus.com/incidents/bcqpwv2cvn06"
+      ],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:25.102570+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2024-12",
+      "url": "https://jira-software.status.atlassian.com/history?page=8",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/lk9b693x5hpn",
+        "https://jira-software.status.atlassian.com/incidents/p0tnky9690qg"
+      ],
+      "registros_no_indice": 10,
+      "consultado_em": "2026-11-22T23:43:27.334345+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2024-11",
+      "url": "https://jira-software.status.atlassian.com/history?page=9",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/g0ssjm9rr6y7",
+        "https://jira-software.status.atlassian.com/incidents/vxj4v0yrd5jt",
+        "https://jira-software.status.atlassian.com/incidents/7kg80x2xwb0r",
+        "https://jira-software.status.atlassian.com/incidents/hcr9n10xyvbf",
+        "https://jira-software.status.atlassian.com/incidents/d342w8m11mkz",
+        "https://jira-software.status.atlassian.com/incidents/1yqsgvhz4vng",
+        "https://jira-software.status.atlassian.com/incidents/tmlz4s4j4hkl"
+      ],
+      "registros_no_indice": 11,
+      "consultado_em": "2026-11-22T23:43:28.329709+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2024-10",
+      "url": "https://jira-software.status.atlassian.com/history?page=9",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/tstjn90zbn26",
+        "https://jira-software.status.atlassian.com/incidents/8zxkfs4twvdc",
+        "https://jira-software.status.atlassian.com/incidents/9kvjw6snfqrw",
+        "https://jira-software.status.atlassian.com/incidents/wcs79hfp1npb",
+        "https://jira-software.status.atlassian.com/incidents/lb04yjdct854",
+        "https://jira-software.status.atlassian.com/incidents/3zypprm2ktfl"
+      ],
+      "registros_no_indice": 16,
+      "consultado_em": "2026-11-22T23:43:28.329709+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2024-09",
+      "url": "https://jira-software.status.atlassian.com/history?page=9",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/ktjsk8b8qgbd",
+        "https://jira-software.status.atlassian.com/incidents/v5jkxyxqdqq5",
+        "https://jira-software.status.atlassian.com/incidents/tys7fdqnxk6l",
+        "https://jira-software.status.atlassian.com/incidents/nlcd7zyblkkv"
+      ],
+      "registros_no_indice": 13,
+      "consultado_em": "2026-11-22T23:43:28.329709+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2024-08",
+      "url": "https://jira-software.status.atlassian.com/history?page=10",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/sxp1qnv35rhf",
+        "https://jira-software.status.atlassian.com/incidents/mjqlsrycngyw",
+        "https://jira-software.status.atlassian.com/incidents/qr6wgkpkp881",
+        "https://jira-software.status.atlassian.com/incidents/2shbvgzl7ljn"
+      ],
+      "registros_no_indice": 11,
+      "consultado_em": "2026-11-22T23:43:29.519510+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2024-07",
+      "url": "https://jira-software.status.atlassian.com/history?page=10",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/psjvdglrk67v",
+        "https://jira-software.status.atlassian.com/incidents/flq6bdblhgg0",
+        "https://jira-software.status.atlassian.com/incidents/228mh0w84zm5"
+      ],
+      "registros_no_indice": 4,
+      "consultado_em": "2026-11-22T23:43:29.519510+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2024-06",
+      "url": "https://jira-software.status.atlassian.com/history?page=10",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/0qnqh908519h",
+        "https://jira-software.status.atlassian.com/incidents/cykb2gltss6c",
+        "https://jira-software.status.atlassian.com/incidents/6zvfcm26z79n"
+      ],
+      "registros_no_indice": 5,
+      "consultado_em": "2026-11-22T23:43:29.519510+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2024-05",
+      "url": "https://jira-software.status.atlassian.com/history?page=11",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/h6rv80btf5x0",
+        "https://jira-software.status.atlassian.com/incidents/7c8832gjydnx",
+        "https://jira-software.status.atlassian.com/incidents/vt3n0fl2lgg9"
+      ],
+      "registros_no_indice": 8,
+      "consultado_em": "2026-11-22T23:43:30.568808+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2024-04",
+      "url": "https://jira-software.status.atlassian.com/history?page=11",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/z38831vq68rz"
+      ],
+      "registros_no_indice": 5,
+      "consultado_em": "2026-11-22T23:43:30.568808+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2024-03",
+      "url": "https://jira-software.status.atlassian.com/history?page=11",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/1jbgfp2yyqwq",
+        "https://jira-software.status.atlassian.com/incidents/svwnx60sfc2q",
+        "https://jira-software.status.atlassian.com/incidents/lpgsb3mm1fhn"
+      ],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:30.568808+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2024-02",
+      "url": "https://jira-software.status.atlassian.com/history?page=12",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/sfb8xzg080jf",
+        "https://jira-software.status.atlassian.com/incidents/37x99g8k7nh2"
+      ],
+      "registros_no_indice": 11,
+      "consultado_em": "2026-11-22T23:43:31.602733+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2024-01",
+      "url": "https://jira-software.status.atlassian.com/history?page=12",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/mcd7bb7rz0pg",
+        "https://jira-software.status.atlassian.com/incidents/z9kvvpkbngws"
+      ],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:31.602733+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2023-12",
+      "url": "https://jira-software.status.atlassian.com/history?page=12",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 5,
+      "consultado_em": "2026-11-22T23:43:31.602733+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2023-11",
+      "url": "https://jira-software.status.atlassian.com/history?page=13",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:32.789636+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2023-10",
+      "url": "https://jira-software.status.atlassian.com/history?page=13",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/66dthj4991q8"
+      ],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:32.789636+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2023-09",
+      "url": "https://jira-software.status.atlassian.com/history?page=13",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/v06f88jbpxxz",
+        "https://jira-software.status.atlassian.com/incidents/ftvbv76d3plt",
+        "https://jira-software.status.atlassian.com/incidents/d6yfsxrfgwl3"
+      ],
+      "registros_no_indice": 11,
+      "consultado_em": "2026-11-22T23:43:32.789636+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2023-08",
+      "url": "https://jira-software.status.atlassian.com/history?page=14",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/b2mvc4m0cbp4",
+        "https://jira-software.status.atlassian.com/incidents/q0qf58v56hgg",
+        "https://jira-software.status.atlassian.com/incidents/gt1rv2vs56yx",
+        "https://jira-software.status.atlassian.com/incidents/324jpl49wvqt"
+      ],
+      "registros_no_indice": 13,
+      "consultado_em": "2026-11-22T23:43:33.871458+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2023-07",
+      "url": "https://jira-software.status.atlassian.com/history?page=14",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/kgq484ssj224"
+      ],
+      "registros_no_indice": 4,
+      "consultado_em": "2026-11-22T23:43:33.871458+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2023-06",
+      "url": "https://jira-software.status.atlassian.com/history?page=14",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/g84s6dz9frd0",
+        "https://jira-software.status.atlassian.com/incidents/yrv286qyldpr",
+        "https://jira-software.status.atlassian.com/incidents/qmgv26v06gtm",
+        "https://jira-software.status.atlassian.com/incidents/ynw94kzp71r3"
+      ],
+      "registros_no_indice": 8,
+      "consultado_em": "2026-11-22T23:43:33.871458+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2023-05",
+      "url": "https://jira-software.status.atlassian.com/history?page=15",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/2wywflq010m9",
+        "https://jira-software.status.atlassian.com/incidents/0xf111gqp3n7",
+        "https://jira-software.status.atlassian.com/incidents/qhw1jvsg3zl7",
+        "https://jira-software.status.atlassian.com/incidents/b7ch86y0850g"
+      ],
+      "registros_no_indice": 4,
+      "consultado_em": "2026-11-22T23:43:35.041081+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2023-04",
+      "url": "https://jira-software.status.atlassian.com/history?page=15",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/j6ys8yh73r6h"
+      ],
+      "registros_no_indice": 4,
+      "consultado_em": "2026-11-22T23:43:35.041081+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2023-03",
+      "url": "https://jira-software.status.atlassian.com/history?page=15",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/jz02836pc5s8",
+        "https://jira-software.status.atlassian.com/incidents/w9bdy401x5xh"
+      ],
+      "registros_no_indice": 3,
+      "consultado_em": "2026-11-22T23:43:35.041081+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2023-02",
+      "url": "https://jira-software.status.atlassian.com/history?page=16",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/bkdmq32rf5kg",
+        "https://jira-software.status.atlassian.com/incidents/m6wd2h8rl3qf",
+        "https://jira-software.status.atlassian.com/incidents/8zghbhgzwkh2",
+        "https://jira-software.status.atlassian.com/incidents/fmq4zlnzyqqw"
+      ],
+      "registros_no_indice": 8,
+      "consultado_em": "2026-11-22T23:43:36.052015+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2023-01",
+      "url": "https://jira-software.status.atlassian.com/history?page=16",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 1,
+      "consultado_em": "2026-11-22T23:43:36.052015+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2022-12",
+      "url": "https://jira-software.status.atlassian.com/history?page=16",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/9llfh7vchqp5",
+        "https://jira-software.status.atlassian.com/incidents/hr06yz6j3x8n"
+      ],
+      "registros_no_indice": 2,
+      "consultado_em": "2026-11-22T23:43:36.052015+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2022-11",
+      "url": "https://jira-software.status.atlassian.com/history?page=17",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/v4kh8mg0jll6",
+        "https://jira-software.status.atlassian.com/incidents/tj9h41kd54yt",
+        "https://jira-software.status.atlassian.com/incidents/qkd6swdlxswh",
+        "https://jira-software.status.atlassian.com/incidents/mx2f7cth8n7c"
+      ],
+      "registros_no_indice": 4,
+      "consultado_em": "2026-11-22T23:43:37.213365+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2022-10",
+      "url": "https://jira-software.status.atlassian.com/history?page=17",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 1,
+      "consultado_em": "2026-11-22T23:43:37.213365+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2022-09",
+      "url": "https://jira-software.status.atlassian.com/history?page=17",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/z7qm00v9639m",
+        "https://jira-software.status.atlassian.com/incidents/m9qm9tt2gyq1",
+        "https://jira-software.status.atlassian.com/incidents/n6s8h80w74td"
+      ],
+      "registros_no_indice": 8,
+      "consultado_em": "2026-11-22T23:43:37.213365+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2022-08",
+      "url": "https://jira-software.status.atlassian.com/history?page=18",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/wy4bf2vy87zw"
+      ],
+      "registros_no_indice": 5,
+      "consultado_em": "2026-11-22T23:43:38.305717+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2022-07",
+      "url": "https://jira-software.status.atlassian.com/history?page=18",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/htz7jdrzj0m8",
+        "https://jira-software.status.atlassian.com/incidents/n27m57jjspxd",
+        "https://jira-software.status.atlassian.com/incidents/nrsh89wb3v0w",
+        "https://jira-software.status.atlassian.com/incidents/zb5kv1l1shy5"
+      ],
+      "registros_no_indice": 9,
+      "consultado_em": "2026-11-22T23:43:38.305717+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2022-06",
+      "url": "https://jira-software.status.atlassian.com/history?page=18",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/0m3mhynf49tq",
+        "https://jira-software.status.atlassian.com/incidents/rr4l7pm7m4rh"
+      ],
+      "registros_no_indice": 3,
+      "consultado_em": "2026-11-22T23:43:38.305717+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2022-05",
+      "url": "https://jira-software.status.atlassian.com/history?page=19",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/ddg45kc467nt",
+        "https://jira-software.status.atlassian.com/incidents/8n801jklt78c",
+        "https://jira-software.status.atlassian.com/incidents/ddxtr8634kjp"
+      ],
+      "registros_no_indice": 7,
+      "consultado_em": "2026-11-22T23:43:39.443252+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2022-04",
+      "url": "https://jira-software.status.atlassian.com/history?page=19",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 2,
+      "consultado_em": "2026-11-22T23:43:39.443252+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2022-03",
+      "url": "https://jira-software.status.atlassian.com/history?page=19",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/49nlklgyqvr2",
+        "https://jira-software.status.atlassian.com/incidents/40l7vdrhcrk8"
+      ],
+      "registros_no_indice": 5,
+      "consultado_em": "2026-11-22T23:43:39.443252+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2022-02",
+      "url": "https://jira-software.status.atlassian.com/history?page=20",
+      "consultado": true,
+      "avisos": [],
+      "registros_no_indice": 1,
+      "consultado_em": "2026-11-22T23:43:40.444418+00:00"
+    },
+    {
+      "provedor": "Jira Software",
+      "mes": "2022-01",
+      "url": "https://jira-software.status.atlassian.com/history?page=20",
+      "consultado": true,
+      "avisos": [
+        "https://jira-software.status.atlassian.com/incidents/5j5754ghwmsl",
+        "https://jira-software.status.atlassian.com/incidents/mg8sgdq8jprb"
+      ],
+      "registros_no_indice": 3,
+      "consultado_em": "2026-11-22T23:43:40.444418+00:00"
+    }
+  ],
+  "fontes_complementares": [
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-january-2022/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:32.608999+00:00",
+      "sha256_html": "f89327e171cdc86eeddc256dd4a6bc148adf89f8349ee2fb63ff77c92d8bf6dd",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-february-2022/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:33.664319+00:00",
+      "sha256_html": "c1e23200e8bec89a7d999a6c4ba490d19beca9e0ef8b709d9783345e9b411c77",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-march-2022/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:34.707652+00:00",
+      "sha256_html": "aecd193239ba3114917d7f2700571e75ad8a7b322e75164a7ab8b8bf10e021e4",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-april-2022/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:35.800241+00:00",
+      "sha256_html": "a96cf74af0e7c1ba43e1a12b16fc5280ae1e54721ad8460c65a24241139d1533",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-may-2022/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:37.038054+00:00",
+      "sha256_html": "234c016d1ca997170bb4dcec6916a21d31bd5a09e618974a1bd072096b932e84",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-june-2022/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:38.068157+00:00",
+      "sha256_html": "c5051053671cb76114eb25dd035a51c1d47b18849f9b104deb63c746546bc9a0",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-july-2022/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:39.142283+00:00",
+      "sha256_html": "dc6b29e9b11c8a9465337e0a3dae7b86ecc5177c5fce3bc2cb4e890341cfa85a",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-august-2022/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:40.279808+00:00",
+      "sha256_html": "07475403df472830e096afd6a5cf19f920a55de66dee4ec91b3cfac2f4e675e2",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-september-2022/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:41.560246+00:00",
+      "sha256_html": "947c613a6e5cd7600b91a35b1b56b1926c9e3b4fb15a696c0eddc13760dca9ab",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2022/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:42.583868+00:00",
+      "sha256_html": "2fb55bbb0694b7c5a04532c75c9a93d089c4c4b67c1e408749f7bd0fe2e9a86b",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-november-2022/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:43.681858+00:00",
+      "sha256_html": "0b1a2e7157a6ae6c32fd1f7aaf8316483beb5d6901abecdf32030ab4d8022de9",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-december-2022/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:44.792984+00:00",
+      "sha256_html": "70ec8693d98001a3592cc6fd418800d37e521969a2925df37d81697efed61d13",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-january-2023/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:46.156287+00:00",
+      "sha256_html": "3309cfa8677bb7a4b3a39badc95909ed8a47d211e72808ffd3113b489b7460c1",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-february-2023/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:47.180054+00:00",
+      "sha256_html": "7f0d0c1e0ea68f6f599a74d14fdb210ef233216bc44f345dca57aef46d9a91ac",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-march-2023/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:48.334157+00:00",
+      "sha256_html": "0e9b271788811892880b3dc5f11cdb0b77de22c812413b6eca7e1761d110704c",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-april-2023/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:49.394383+00:00",
+      "sha256_html": "296b0f6af2ceb685680d58398a5c81a662b3a80e478e6f35255b030b754b8c9e",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-may-2023/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:50.424067+00:00",
+      "sha256_html": "b9a26013f7385a69eed780da1e75692de1e277774967d5043bc9534644e117db",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-june-2023/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:52.434799+00:00",
+      "sha256_html": "55ef6fe1b227fc940b7fb81b10e55d580bcb23b311b870bac53202ca0597668d",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-july-2023/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:53.838282+00:00",
+      "sha256_html": "433a7afdc9fc472b3d10ad3ffd2ec33c6a22f348ac2ab18c7c69384f355da226",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-august-2023/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:54.932805+00:00",
+      "sha256_html": "8e4e3d86602ee856d115ae2b3c8145f82485aef2c6fbe2734f730de2ba6310a7",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-september-2023/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:55.902629+00:00",
+      "sha256_html": "a32517e70d13ecc65b79af376fe509daefdb9a8ea186ccaa97ff7d442b1b7508",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2023/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:57.022126+00:00",
+      "sha256_html": "8046fcdb9e6841d11c4e8896e65972e381a839db8c1fc0d26a56dea1e038ae2c",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-november-2023/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:58.248590+00:00",
+      "sha256_html": "d614aa727a401d8413410d5263b826d1c9e3b1f669fa4b5e0ba76d1ad64d97e3",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-december-2023/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:47:59.340215+00:00",
+      "sha256_html": "8dabda61215b34633794b5e943b2bcaaf4f5d55e36b4e6633d2fcc4e21f0b8e2",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-january-2024/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:00.469018+00:00",
+      "sha256_html": "7b32242d0e0dc1d4f80a84f0bb91a4bdb2bbc1607cb89d6ce5f804ef34a9c079",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-february-2024/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:01.538858+00:00",
+      "sha256_html": "48543d39d1da7946ff804fc966a31058cf4100a3492adde698d49be619e5686c",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-march-2024/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:02.743969+00:00",
+      "sha256_html": "c42a8325ea25914271314fc5b711eabd99aa39154395500ed43dd3078964bb16",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-april-2024/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:03.764303+00:00",
+      "sha256_html": "c155e46300fdf57c32d63fd177bc30ad6dc931720cd8df21b1f2c190a9ad8054",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-may-2024/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:04.820052+00:00",
+      "sha256_html": "7a808e134e0e6019afa6a4c75b141dc5402b088e1ef9d0cfa14eb1796a9297dd",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-june-2024/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:06.108526+00:00",
+      "sha256_html": "89031af11bdbdcec444659db36ac0351cc7dc1396e360cd9a312edb33a7e0d12",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-july-2024/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:07.245927+00:00",
+      "sha256_html": "753f27aae84d9d651e167f1884061a0f6d8486f418769028a5b0a69849f35e7e",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-august-2024/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:08.337127+00:00",
+      "sha256_html": "5efd88d90faeec942e37529809a0657bd330b7098b5894a3aa85a29a93358f41",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-september-2024/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:09.400371+00:00",
+      "sha256_html": "bdf4903b1fee2a0cd2068688f09eb2fd63367bae5bd9fbe0802eef969d9050d8",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2024/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:10.425352+00:00",
+      "sha256_html": "72fffb3b94423f373b83ef0f6497c466b9c6988a9b29e6fab632cf32fc05052b",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-november-2024/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:11.739609+00:00",
+      "sha256_html": "9241fbf5c536570685a9f4da8d486d39ef354044cb04dd6c516b10c9b0c61f91",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-december-2024/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:12.742833+00:00",
+      "sha256_html": "2b9afc84b020d891cba5f80624f237721196d6e54a324d77855078403735ed57",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-january-2025/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:13.881534+00:00",
+      "sha256_html": "a7d57d570ed5bdf6f5ba260c9d6c19466e41ecb72aaf28075e758055d7894b0b",
+      "erro": null
+    },
+    {
+      "url": "https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:15.475866+00:00",
+      "sha256_html": "a6652d71aee188c6810e7bce63544b41ec7f88bb996ecfdc4971c262f1a23e2d",
+      "erro": null
+    },
+    {
+      "url": "https://discord.com/blog/authentication-outage",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:48:17.505693+00:00",
+      "sha256_html": "7759625c09b20f849631a629e385e3cb331f37654080953100d305dda59818e1",
+      "erro": null
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/rotating-credentials-for-github-com-and-new-ghes-patches/",
+      "acessivel": true,
+      "consultado_em": "2026-11-22T23:50:02.979062+00:00",
+      "sha256_html": "e9f9fb6e15793a71dabd09ea005811d404972ea89110a4eda6e51d82eda8f53f",
+      "erro": null
+    }
+  ]
+}
