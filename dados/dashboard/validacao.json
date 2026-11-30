@@ -1,0 +1,22 @@
+{
+  "status": "aprovado",
+  "checagens": [
+    "campos, enums e datas válidos",
+    "497 registros de origem rastreados em 492 episódios",
+    "5 agrupamentos fundamentados, sem fundir provedores",
+    "487 episódios principais, 486 na sensibilidade hipotética",
+    "213 combinações provedor/mês únicas",
+    "3156 e 3159 dias de serviço nas janelas",
+    "71 meses em cada visão, inclusive zeros",
+    "episódios dentro de dias com cobertura",
+    "divisões por zero como null, sem NaN ou Infinity",
+    "fontes e revisões originais preservadas"
+  ],
+  "inputs_sha256": {
+    "dados/incidentes-isabela.json": "6e5b579827d2fd890f316c610197ebb027bd60da1fb92f49257378929ffee5ae",
+    "dados/incidentes-luis.json": "cee95366e397cca1cbab1d04516d0d1dfe6bb2e99a91348dd350050a3e39c42a",
+    "dados/auditoria-isabela.json": "ecb1d28b97d338c806644b3f2cf077d52b849e6817a9a49d0ba7ec3673c9bed7",
+    "dados/auditoria-luis.json": "99dc5e0b1bb21d657e14e3cfeb65bee45febc7c1ad401ff2956810183fed02e9",
+    "PLANO-GQM.md": "7a7bdd7c24950cff73dadba1ed14c455e2e89918f41328f8fe3fcb644ddac2b8"
+  }
+}

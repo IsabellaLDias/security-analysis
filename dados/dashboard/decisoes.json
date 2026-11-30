@@ -1,0 +1,29 @@
+{
+  "versao": "1.0.0",
+  "data": "2026-11-29",
+  "agrupamentos": [
+    {"id": "github-azure-2026-02-02", "membros": ["github-xwn6hjps36ty", "github-t4s6xgbwv60j"], "preferido": "github-xwn6hjps36ty", "fundamento": "Os dois pós-incidentes atribuem uma interrupção contínua no mesmo provedor à mesma política Azure FNJ8-VQZ, com janelas sobrepostas. A unidade é episódio por provedor, não por serviço atingido."},
+    {"id": "github-certificado-2026-07-19", "membros": ["github-8vfyvq16hzh9", "github-ph5nns5y4gxj"], "preferido": "github-8vfyvq16hzh9", "fundamento": "O próprio provedor declara que o segundo aviso foi aberto antes de compreenderem a relação e consolida a investigação no primeiro."},
+    {"id": "jira-aws-2021-12-07", "membros": ["jira-software-c7r8fv9f74mj", "jira-software-j6bcmb5tn0mj"], "preferido": "jira-software-c7r8fv9f74mj", "fundamento": "As duas páginas publicam o mesmo pós-incidente coletivo, mesmo início, mesmo evento AWS e impacto no Jira e em Automation. Um episódio Jira, com vários serviços."},
+    {"id": "jira-tls-2021-12-08", "membros": ["jira-software-z1v22j28zm2m", "jira-software-sprsv2gy9xbn"], "preferido": "jira-software-z1v22j28zm2m", "fundamento": "O pós-incidente TLS inclui expressamente Automation for Jira e cobre a mesma janela iniciada às 02:45 UTC do aviso de automação. A resolução operacional de ambos termina às 03:58; não são agrupados apenas por terem a mesma data."},
+    {"id": "jira-forge-2025-11-20", "membros": ["jira-software-8z47lzs9vmng", "jira-software-7bzfkytx11c7"], "preferido": "jira-software-8z47lzs9vmng", "fundamento": "As duas páginas descrevem a mesma perda de valores nos mesmos campos Forge na mesma operação e reproduzem literalmente a mesma resolução; uma delas fornece início às 07:00. Causa continua indeterminada. A menção a gargalo de banco no resumo da cobertura Luis não é sustentada por essas páginas."}
+  ],
+  "manter_separados": [
+    {"membros": ["github-xr3myzj7ms51", "github-h02n9572mx9y"], "fundamento": "O relatório combinado descreve 15:49–16:48 e 17:20–17:55, com recuperação e uma nova implantação que reintroduziu a falha. Relatório comum não significa interrupção contínua. A descrição consolidada não duplica a segunda janela no primeiro registro."},
+    {"membros": ["discord-dsv750sj44fn", "discord-jxpmdts24t6d"], "fundamento": "Provável duplicidade: mesmo sintoma e resoluções próximas. As páginas não contêm vínculo explícito nem causa ou início comum suficientemente detalhados. Manter separados na análise principal; simular união somente na sensibilidade rotulada como hipótese."},
+    {"membros": ["github-yyj2cdqdjbhk", "github-zhtplv7zd052"], "fundamento": "A fonte descreve recuperação seguida por nova ocorrência de carga três horas depois. Causa comum não basta para fundir episódios descontínuos."}
+  ],
+  "exclusoes_principal": [
+    {"id": "github-5hjghvwvqztc", "motivo": "Somente páginas de marketing; a fonte nega impacto nos produtos operacionais."},
+    {"id": "github-thpkk85p1sjy", "motivo": "Somente formulários e descadastramento de marketing."},
+    {"id": "discord-nrwykczfny3n", "motivo": "Somente homepage institucional/marketing; sem impacto no cliente ou servidores de chat/voz."},
+    {"id": "github-xb30mby9fs5x-slack", "motivo": "A independência do episódio é documentada, mas a gravidade individual major/critical de Slack não é publicada; a gravidade pertence ao aviso conjunto."},
+    {"id": "github-syg5c6b5ls76", "motivo": "Aviso genérico sem serviço, sintomas específicos ou vínculo confirmado com outra queda; identidade e impacto não suficientemente verificáveis."}
+  ],
+  "sensibilidade_discord": {"id": "discord-503-2026-03-12-hipotese", "membros": ["discord-dsv750sj44fn", "discord-jxpmdts24t6d"], "preferido": "discord-dsv750sj44fn", "fundamento": "Somente cenário hipotético para quantificar efeito da duplicidade plausível; não promove a hipótese a confirmação."},
+  "vinculos_ataque": {
+    "github-ql942tw29yl6": {"tipo": "direto_confirmado", "fundamento": "A revisão classifica abuso distribuído deliberado para evadir rate limits como ataque com impacto. A fonte final confirma tráfego e efeito; a designação inicial de botnet era provável, não identificação forense definitiva."},
+    "github-m7n7sm0sr1pz": {"tipo": "suspeito", "fundamento": "Tráfego abusivo com efeito documentado; mantida classificação suspeita da revisão, sem inventar confirmação de DDoS ou coordenação."},
+    "github-zkxwbgr0cnmx": {"tipo": "agravamento_confirmado", "fundamento": "O pós-incidente diz que ataques de scraping dificultaram a recuperação. A causa primária continua operacional. Contar separadamente como agravamento, sem somar duas vezes o mesmo episódio."}
+  }
+}

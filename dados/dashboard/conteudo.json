@@ -1,0 +1,74 @@
+{
+  "titulo": "Quedas documentadas e evidência de ataques com IA",
+  "introducao": "O estudo analisa comunicados públicos de disponibilidade de GitHub, Discord e Jira Software entre 2021 e 18 de novembro de 2026. Compara a frequência de episódios publicados, investiga atribuições a ataques e verifica se existe evidência de IA usada pelo atacante no mesmo episódio. Não realiza ataques nem analisa repositórios como objeto de pesquisa.",
+  "rotulos": {
+    "referencia": "Referência · 01/01/2021 a 18/11/2023",
+    "recente": "Recente · 01/01/2024 a 18/11/2026",
+    "principal": "Principal · serviços operacionais e gravidade verificável",
+    "amplo": "Amplo · inclui casos de escopo ou gravidade incertos",
+    "sensibilidade_discord": "Sensibilidade · hipótese de um aviso Discord duplicado",
+    "operacional": "Causa operacional documentada",
+    "indeterminada": "Causa indeterminada",
+    "ataque_confirmado": "Ataque confirmado na revisão das fontes",
+    "ataque_suspeito": "Ataque suspeito",
+    "sem_evidencia_suficiente": "Sem evidência suficiente",
+    "nulo": "Não calculável",
+    "zero": "0 casos documentados"
+  },
+  "avisos_obrigatorios": [
+    "São episódios publicados, não todas as falhas ou tentativas de ataque reais.",
+    "Ausência de evidência de IA não significa ausência de uso de IA.",
+    "A comparação temporal não demonstra que a IA causou mudanças na disponibilidade.",
+    "2023 inclui adoção inicial de IA e não é um período sem IA; use referência e recente, nunca antes e depois da IA.",
+    "2026 é parcial até 18/11. Os anos da série histórica não têm todos a mesma exposição.",
+    "As taxas agregadas usam a soma dos dias observados dos provedores. Uma mudança de provedor altera o denominador.",
+    "A causa operacional primária pode coexistir com um ataque que dificultou a recuperação; as duas dimensões aparecem separadas."
+  ],
+  "perguntas_gqm": [
+    {"id": "Q1", "pergunta": "As plataformas divulgaram mais quedas de impacto alto?", "campo": "taxa_quedas_por_100_dias_servico", "interpretacao": "Comparar taxas por provedor e período, não somente contagens. O resultado é descritivo dos comunicados revisados."},
+    {"id": "Q2", "pergunta": "Aumentaram as quedas provocadas ou agravadas por ataques?", "campo": "taxa_ataques_com_impacto_por_100_dias_servico", "interpretacao": "Mostrar ataque direto e agravamento documentado em categorias separadas. Suspeitos não entram no numerador confirmado. A parte indeterminada limita conclusões sobre todos os ataques reais."},
+    {"id": "Q3", "pergunta": "Em quantas quedas por ataque há evidência de IA usada pelo atacante?", "campo": "ia_ofensiva_confirmada_com_impacto", "interpretacao": "Exigir ligação entre IA ofensiva, ataque e impacto no mesmo episódio. Quando não há ataques confirmados, a fração de IA entre ataques é não calculável, e não zero por cento."},
+    {"id": "Q4", "pergunta": "Ataques com IA tiveram maior chance de causar queda?", "campo": "q4_chance_de_sucesso", "interpretacao": "Não calculável: faltam os totais de tentativas, com e sem IA, e seus desfechos. Não estimar probabilidade de sucesso a partir de quedas publicadas."}
+  ],
+  "classificacao_pesquisa": [
+    {"categoria": "Natureza", "classificacao": "Aplicada", "justificativa": "A análise produz evidências para orientar interpretação de riscos e continuidade de serviços em operação."},
+    {"categoria": "Objetivos", "classificacao": "Descritiva e exploratória", "justificativa": "Descreve frequências e causas publicadas e explora evidências de IA ofensiva. Não identifica um efeito causal explicativo da IA."},
+    {"categoria": "Abordagem", "classificacao": "Mista", "justificativa": "Combina contagens e taxas quantitativas com interpretação qualitativa de comunicados e pós-incidentes para classificar causa e evidência."},
+    {"categoria": "Procedimentos", "classificacao": "Documental, com análise de casos em três plataformas", "justificativa": "As fontes são documentos operacionais já publicados. Os casos contextualizam as medições; o protocolo não inclui intervenção ou survey."},
+    {"categoria": "Tempo", "classificacao": "Longitudinal retrospectiva", "justificativa": "Reconstrói uma série de ocorrências ao longo de 2021–2026. A extração em poucas datas não transforma a série temporal em uma observação transversal."},
+    {"categoria": "Controle", "classificacao": "Não experimental / observacional", "justificativa": "Não há manipulação de IA, randomização, grupo de tratamento ou controle das condições dos provedores."},
+    {"categoria": "Evidência", "classificacao": "Observacional documental; força descritiva e associativa", "justificativa": "É adequada para caracterizar os episódios documentados, mas limitada para atribuir causalidade. Não se atribui número de nível sem a escala específica da disciplina; não equivale a ensaio controlado ou revisão sistemática."}
+  ],
+  "ameacas_validade": [
+    {"tipo": "Construto", "ameaca": "Aviso major/critical é uma aproximação de gravidade, e ausência de relato não comprova ausência de ataque ou IA. A taxonomia do GitHub mudou em 2026.", "tratamento": "Preservar gravidade original, justificar categorias, distinguir IA afetada de IA ofensiva e expor casos indeterminados. Não chamar a métrica de todos os ataques."},
+    {"tipo": "Interna", "ameaca": "Carga, tamanho das plataformas, arquitetura, mitigação, práticas de divulgação e mudanças operacionais podem explicar diferenças temporais.", "tratamento": "Comparar os mesmos provedores, ajustar exposição e usar falhas operacionais como contexto. Não atribuir diferenças temporais causalmente à IA."},
+    {"tipo": "Externa", "ameaca": "Três plataformas com histórico público não representam todos os sistemas, empresas, aeroportos ou organizações atingidas por ataques.", "tratamento": "Limitar conclusões ao recorte, apresentar por provedor e não extrapolar a população de usuários afetados a partir do número de contas cadastradas."},
+    {"tipo": "Conclusão", "ameaca": "Poucas atribuições confirmadas, casos indeterminados, decisões de agrupamento e exposições diferentes alteram estimativas.", "tratamento": "Publicar contagens e denominadores, usar cenários de sensibilidade e null para razões indefinidas. Não produzir p-valores ou precisão inferencial sem desenho e pressupostos adequados."}
+  ],
+  "reaproveitamento": [
+    {"origem": "LAB01", "pratica": "Coleta estruturada, critérios de seleção e rastreabilidade", "aplicacao_aqui": "Os avisos são triados por regra declarada, preservando URLs, recorte e exclusões. O objeto atual é o serviço em operação, não o repositório minerado no LAB01.", "tipo": "Metodológico; não afirma reutilização literal de código", "evidencia_historico": "Chats Sprint 1 Lab 1 e Resumo Sprint 1 Isabella: consultas, integração de coletas e interpretação das métricas de repositórios."},
+    {"origem": "LAB03 / DORA", "pratica": "Consolidação, dicionário, qualidade dos dados e limites de indicadores indiretos", "aplicacao_aqui": "Duas entregas são normalizadas, as decisões de deduplicação são registradas e os denominadores são explícitos. Uma falha publicada não equivale a um ataque; uma falha de CI também não equivalia a falha de produção no DORA.", "tipo": "Metodológico; sem importar métricas DORA ou alegar nova amostra-ouro independente", "evidencia_historico": "Chat Interpretar issue 6 da sprint 2 e README local DORA: dataset consolidado, dicionário, rotulação e distinção entre proxies e produção."},
+    {"origem": "LAB04", "pratica": "Reprodutibilidade e distinção entre descrição, teste de hipótese e causalidade", "aplicacao_aqui": "O pipeline offline gera os mesmos JSONs; resultados observacionais não recebem p-valores da simulação anterior. Não se aplicam Welch ou Mann-Whitney automaticamente a contagens raras de ataques.", "tipo": "Metodológico; sem reutilização das simulações ou dos testes estatísticos do LAB04", "evidencia_historico": "Chat Desenvolver parte do LAB04: coleta, parâmetros, simulação com semente e JSONs reproduzíveis para dashboard."}
+  ],
+  "relevancia_softwares": [
+    {"provedor": "GitHub", "indicador": "Mais de 180 milhões de desenvolvedores", "referencia": "Octoverse 2025", "fonte": "https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/", "acesso": "2026-11-29", "limite": "Dimensão da plataforma; não é número de usuários atingidos pelos incidentes da base."},
+    {"provedor": "Discord", "indicador": "Mais de 90 milhões de usuários ativos por dia", "referencia": "Dados internos, quarto trimestre de 2025, exibidos na página institucional", "fonte": "https://discord.com/company", "acesso": "2026-11-29", "limite": "Métrica diária de escala; não multiplicar pela duração de incidentes para estimar usuários-hora afetados."},
+    {"provedor": "Jira Software", "indicador": "Mais de 100 mil clientes de Jira Software", "referencia": "Carta aos acionistas Q4 FY22; marco histórico de 2022", "fonte": "https://www.atlassian.com/blog/company-news/shareholder-letter-q4fy22", "acesso": "2026-11-29", "limite": "Marco histórico específico de Jira Software, não estimativa de clientes atuais nem de atingidos por uma queda. Evita confundir a base de clientes de toda a Atlassian com a de Jira Software."}
+  ],
+  "impacto_pratico": "Para equipes que dependem dessas plataformas, falhas em bancos, configuração, credenciais e dependências externas podem interromper trabalho e automação. O estudo recomenda separar disponibilidade, atribuição a ataques e evidência de IA ao interpretar incidentes. As taxas descrevem recorrência documentada; não medem indisponibilidade total, prejuízo financeiro ou usuários afetados. Não há duração padronizada suficiente para calcular SLA ou usuários-hora.",
+  "escalas_metricas": [
+    {"metrica": "Contagem de episódios", "escala": "Razão; discreta", "analise": "Contagens e taxas por exposição."},
+    {"metrica": "Data e série temporal", "escala": "Temporal; intervalos em dias", "analise": "Recortes inclusivos, meses observados e corte parcial."},
+    {"metrica": "Causa, evidência de IA e revisão", "escala": "Nominal", "analise": "Frequências e proporções; não calcular média dessas categorias."},
+    {"metrica": "Impacto major/critical", "escala": "Ordinal declarada pelo provedor", "analise": "Frequências; não converter níveis em média de gravidade."}
+  ],
+  "etica": "Foram usados comunicados públicos e consultas com limitação de frequência. Não houve execução de ataques, teste de carga em terceiros, contas reais de participantes ou coleta de dados pessoais de usuários. A sondagem inicial e as consultas de cada entrega estão descritas nas auditorias individuais.",
+  "roteiro_apresentacao": [
+    "Apresentar os três serviços e o problema de distinguir queda, ataque e uso ofensivo de IA.",
+    "Mostrar objetivo GQM e explicar que as janelas são referência e recente, com exposições comparáveis.",
+    "Percorrer cobertura, classificação e decisões de consolidação antes de mostrar o resultado.",
+    "Comparar taxas por provedor e abrir os casos de ataque direto, suspeita e agravamento.",
+    "Mostrar que Q3 não encontrou comprovação e Q4 não pode ser calculada com esses dados.",
+    "Alternar para a sensibilidade, explicar as quatro ameaças à validade e concluir com implicações para usuários."
+  ]
+}

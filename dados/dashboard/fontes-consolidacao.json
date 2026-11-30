@@ -1,0 +1,142 @@
+[
+  {
+    "url": "https://discordstatus.com/incidents/dsv750sj44fn",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:28.860400+00:00",
+    "sha256": "1a1a9d86b8f8bae380f90194ddb656c70e801ee7132fcca2ed58e8bcc68df860",
+    "error": null
+  },
+  {
+    "url": "https://discordstatus.com/incidents/jxpmdts24t6d",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:29.880924+00:00",
+    "sha256": "3c412117235231b9fcbf8842ebead77fa09f260bac8cc97cd4ea3ca7547c215b",
+    "error": null
+  },
+  {
+    "url": "https://www.githubstatus.com/incidents/t4s6xgbwv60j",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:32.334858+00:00",
+    "sha256": "9000af9ffa4061f2ed92efc749d611c8f3f8e6a01d5f72306d8b16033f4a8f1d",
+    "error": null
+  },
+  {
+    "url": "https://www.githubstatus.com/incidents/xwn6hjps36ty",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:33.348795+00:00",
+    "sha256": "f89e7bb605123ee04840abd5800d45b45db388b661d6190c1c61b29f6f866254",
+    "error": null
+  },
+  {
+    "url": "https://www.githubstatus.com/incidents/ql942tw29yl6",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:34.461955+00:00",
+    "sha256": "5d669628e53f4d2d745ca1c0549e186962c7637e6626caff1aa2f4911528d8cc",
+    "error": null
+  },
+  {
+    "url": "https://www.githubstatus.com/incidents/m7n7sm0sr1pz",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:35.517489+00:00",
+    "sha256": "2a7c34ed75fac26d203cae8061b75922118c05d93dd7ace55d900db24ed66595",
+    "error": null
+  },
+  {
+    "url": "https://www.githubstatus.com/incidents/8vfyvq16hzh9",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:36.667485+00:00",
+    "sha256": "0d87c3b8ca9779e046ca310cdd2ab0ba7ceb48fd1d0c5472a91e3573e29d73a0",
+    "error": null
+  },
+  {
+    "url": "https://www.githubstatus.com/incidents/ph5nns5y4gxj",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:37.696507+00:00",
+    "sha256": "725c76a13a9efd456175b10c7d3521ce61a5d214c11a5becb66daeea977aeab6",
+    "error": null
+  },
+  {
+    "url": "https://www.githubstatus.com/incidents/zkxwbgr0cnmx",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:38.892136+00:00",
+    "sha256": "7dc9d7b5865cdf2078aa2863cdd5eca5353ff32b7147fb4bf7e3b879277c6cd5",
+    "error": null
+  },
+  {
+    "url": "https://www.githubstatus.com/incidents/h02n9572mx9y",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:39.924061+00:00",
+    "sha256": "efa2b4d1d5f951fec766667793a43ae23eadbee1624fcbba9b9bb6bf8f5fb5fa",
+    "error": null
+  },
+  {
+    "url": "https://www.githubstatus.com/incidents/xr3myzj7ms51",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:41.009750+00:00",
+    "sha256": "d6e56eabb5b1221b348c1ff9239502d20781ba501e25060e2e52ee3693364725",
+    "error": null
+  },
+  {
+    "url": "https://jira-software.status.atlassian.com/incidents/c7r8fv9f74mj",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:43.284027+00:00",
+    "sha256": "0e3359de48a96905e8e8f30da833372b38b48586eefa489831fb4b8bc498e871",
+    "error": null
+  },
+  {
+    "url": "https://jira-software.status.atlassian.com/incidents/j6bcmb5tn0mj",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:44.344261+00:00",
+    "sha256": "c00bc75073f1596faee4ee777b1c9717e45b7e88a40a84358d3459c36c214f74",
+    "error": null
+  },
+  {
+    "url": "https://jira-software.status.atlassian.com/incidents/sprsv2gy9xbn",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:45.433532+00:00",
+    "sha256": "3664a6c4eb2637c97f4d6e249aadaa0131dbc963122aafdf166f108aab508c25",
+    "error": null
+  },
+  {
+    "url": "https://jira-software.status.atlassian.com/incidents/z1v22j28zm2m",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:46.544406+00:00",
+    "sha256": "c278a6c485d325df20f36100e0b5805e6dd3c4aa2e1a58593aeb1764babc323e",
+    "error": null
+  },
+  {
+    "url": "https://jira-software.status.atlassian.com/incidents/7bzfkytx11c7",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:47.645332+00:00",
+    "sha256": "d6c7781d3d60c578672335f89a5d1b7a0fda75aa0af63220dcb96976bc1236cb",
+    "error": null
+  },
+  {
+    "url": "https://jira-software.status.atlassian.com/incidents/8z47lzs9vmng",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:48.762397+00:00",
+    "sha256": "892e222ed91b0e5a60bf06b0dd3e44198ed88167ee4bd60c68d58278027b9720",
+    "error": null
+  },
+  {
+    "url": "https://github.blog/news-insights/company-news/github-availability-report-april-2026/",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:51.549367+00:00",
+    "sha256": "c100d60fc38c7caaf7c93f11cea7cadcd0364ab10f0edc19e8759b849778a6d0",
+    "error": null
+  },
+  {
+    "url": "https://github.blog/news-insights/company-news/github-availability-report-june-2026/",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:52.732526+00:00",
+    "sha256": "95c0e3508112f889c70e49cc9c365d83b12bdbcec9d0ed8bff3ba5e1584e009a",
+    "error": null
+  },
+  {
+    "url": "https://github.blog/news-insights/company-news/github-availability-report-august-2026/",
+    "ok": true,
+    "consultado_em": "2026-11-29T22:52:53.869863+00:00",
+    "sha256": "c4cf8e421ddbf9c1d3579370559aa502ba518d48173bc04e0d0bdfef8182f9fd",
+    "error": null
+  }
+]
