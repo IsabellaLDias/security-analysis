@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Security Analysis — Quedas documentadas e evidência de ataques com IA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-copy">
+        <h1 id="titulo-estudo">Quedas documentadas e evidência de ataques com IA</h1>
+        <p id="subtitulo-recorte" class="subtitle">GitHub, Discord e Jira Software · 01/01/2021 a 18/11/2026 (corte em 18/11/2026)</p>
+        <p id="introducao-estudo" class="lead">Carregando dados do estudo…</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="../RELATORIO-FINAL.md" target="_blank" rel="noopener noreferrer">Relatório (MD)</a>
+        <a class="btn btn-secondary" href="../RELATORIO-FINAL.pdf" target="_blank" rel="noopener noreferrer">Relatório (PDF)</a>
+        <a class="btn btn-secondary" href="../dados/dashboard/RESULTADOS.md" target="_blank" rel="noopener noreferrer">Resultados</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="filters-bar" aria-label="Filtros globais do painel">
+    <div class="container filters-inner">
+      <div class="filter-group">
+        <label for="filtro-cenario">Cenário analítico</label>
+        <select id="filtro-cenario" name="cenario" disabled>
+          <option value="principal">Carregando…</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filtro-provedor">Provedor</label>
+        <select id="filtro-provedor" name="provedor" disabled>
+          <option value="Todos">Carregando…</option>
+        </select>
+      </div>
+      <div class="filter-meta" id="estado-visao" aria-live="polite">
+        Carregando dados do estudo…
+      </div>
+    </div>
+  </section>
+
+  <main id="conteudo-principal" class="container main-content">
+    <div id="banner-estado" class="state-banner" role="status" aria-live="polite">
+      Carregando dados do estudo…
+    </div>
+
+    <div id="app-conteudo" hidden>
+      <section class="section" aria-labelledby="sec-sintese-titulo">
+        <h2 id="sec-sintese-titulo">Síntese do estudo completo (cenário principal)</h2>
+        <p class="section-note">Esta síntese resume o recorte global completo dos três provedores no cenário principal e não muda ao filtrar um provedor isolado.</p>
+        <div id="sintese-global" class="synthesis-grid"></div>
+        <details class="inline-details">
+          <summary>Avisos obrigatórios de leitura e limites da comparação</summary>
+          <ul id="lista-avisos" class="plain-list"></ul>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sec-cartoes-titulo">
+        <div class="section-head">
+          <div>
+            <h2 id="sec-cartoes-titulo">Indicadores da visão selecionada</h2>
+            <p id="subtitulo-visao" class="section-note"></p>
+          </div>
+        </div>
+        <div id="grade-cartoes" class="kpi-grid"></div>
+      </section>
+
+      <section class="section" aria-labelledby="sec-perguntas-titulo">
+        <h2 id="sec-perguntas-titulo">Perguntas GQM e limites de resposta</h2>
+        <div id="grade-perguntas" class="gqm-grid"></div>
+      </section>
+
+      <section class="section" aria-labelledby="sec-graficos-titulo">
+        <h2 id="sec-graficos-titulo">Comparações e séries temporais</h2>
+        <div class="charts-grid">
+          <article class="panel" aria-labelledby="chart-provedores-titulo">
+            <div class="panel-head">
+              <div>
+                <h3 id="chart-provedores-titulo">Taxa de quedas por provedor (por 100 dias observados)</h3>
+                <p id="chart-provedores-sub" class="panel-note">Comparação entre Referência (01/01/2021–18/11/2023) e Recente (01/01/2024–18/11/2026).</p>
+              </div>
+            </div>
+            <div id="chart-provedores" class="chart-box"></div>
+            <p id="chart-provedores-tooltip" class="chart-readout" aria-live="polite">Passe o cursor ou selecione uma barra para ver episódios, dias observados e taxa exata.</p>
+          </article>
+
+          <article class="panel" aria-labelledby="chart-causas-titulo">
+            <div class="panel-head">
+              <div>
+                <h3 id="chart-causas-titulo">Distribuição de causas primárias por período</h3>
+                <p class="panel-note">Agravamentos por ataque permanecem na categoria operacional; as 4 categorias seguem visíveis mesmo com zero.</p>
+              </div>
+              <div class="segmented" role="group" aria-label="Modo de exibição das causas">
+                <button type="button" class="seg-btn is-active" data-causas-modo="contagem" aria-pressed="true">Contagem</button>
+                <button type="button" class="seg-btn" data-causas-modo="percentual" aria-pressed="false">Porcentagem</button>
+              </div>
+            </div>
+            <div id="chart-causas" class="chart-box"></div>
+            <ul id="legenda-causas" class="legend-list"></ul>
+          </article>
+
+          <article class="panel panel-wide" aria-labelledby="chart-serie-titulo">
+            <div class="panel-head">
+              <div>
+                <h3 id="chart-serie-titulo">Série histórica de taxas (2021–2026)</h3>
+                <p id="chart-serie-sub" class="panel-note">Inclui 2023 completo como transição histórica; novembro/2026 é parcial até dia 18. Zeros observados permanecem 0.</p>
+              </div>
+              <div class="segmented" role="group" aria-label="Granularidade da série histórica">
+                <button type="button" class="seg-btn is-active" data-serie-modo="mensal" aria-pressed="true">Mensal (71 meses)</button>
+                <button type="button" class="seg-btn" data-serie-modo="anual" aria-pressed="false">Anual (2021–2026)</button>
+              </div>
+            </div>
+            <div id="chart-serie" class="chart-box"></div>
+            <p id="chart-serie-tooltip" class="chart-readout" aria-live="polite">Passe o cursor ou foque um ponto da série para consultar mês/ano, episódios, dias observados e taxa.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="sec-ataques-titulo">
+        <h2 id="sec-ataques-titulo">Ataques, evidência de IA e análise de sensibilidade</h2>
+        <div class="two-col-grid">
+          <article class="panel" aria-labelledby="sub-ataques-ia">
+            <h3 id="sub-ataques-ia">Vínculos de ataque (Q2) e evidência de IA (Q3 / Q4)</h3>
+            <div id="quadro-ataques-ia"></div>
+          </article>
+          <article class="panel" aria-labelledby="sub-sensibilidade">
+            <h3 id="sub-sensibilidade">Comparação entre cenários de sensibilidade</h3>
+            <p class="panel-note">Compara os três cenários para o provedor selecionado. O cenário Discord testa a hipótese de união adicional sem promovê-la a confirmação.</p>
+            <div class="table-scroll">
+              <table id="tabela-sensibilidade" class="data-table compact-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Cenário</th>
+                    <th scope="col" class="num">Ref. (ep.)</th>
+                    <th scope="col" class="num">Taxa ref.</th>
+                    <th scope="col" class="num">Rec. (ep.)</th>
+                    <th scope="col" class="num">Taxa rec.</th>
+                    <th scope="col" class="num">Variação</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="sec-episodios-titulo">
+        <div class="section-head">
+          <div>
+            <h2 id="sec-episodios-titulo">Episódios e fontes rastreáveis</h2>
+            <p class="section-note">Os filtros abaixo afetam apenas esta tabela e o arquivo JSON exportado; os cartões e gráficos acima usam os filtros globais.</p>
+          </div>
+          <div class="table-actions">
+            <button type="button" id="btn-exportar-json" class="btn btn-primary">Baixar JSON filtrado</button>
+          </div>
+        </div>
+
+        <div class="table-controls" role="search" aria-label="Filtros locais da tabela de episódios">
+          <div class="control-item">
+            <label for="busca-tabela">Buscar texto</label>
+            <input id="busca-tabela" type="search" placeholder="Provedor, serviço, título ou justificativa…" />
+          </div>
+          <div class="control-item">
+            <label for="filtro-causa">Causa primária</label>
+            <select id="filtro-causa">
+              <option value="">Todas as causas</option>
+              <option value="operacional">Operacional</option>
+              <option value="indeterminada">Indeterminada</option>
+              <option value="ataque_confirmado">Ataque confirmado</option>
+              <option value="ataque_suspeito">Ataque suspeito</option>
+            </select>
+          </div>
+          <div class="control-item">
+            <label for="filtro-impacto">Impacto declarado</label>
+            <select id="filtro-impacto">
+              <option value="">Todos</option>
+              <option value="major">Major</option>
+              <option value="critical">Critical</option>
+            </select>
+          </div>
+          <div class="control-item">
+            <label for="filtro-janela">Janela</label>
+            <select id="filtro-janela">
+              <option value="">Todas (série completa)</option>
+              <option value="referencia">Referência (2021–18/11/2023)</option>
+              <option value="recente">Recente (2024–18/11/2026)</option>
+              <option value="fora">Fora das janelas (19/11–31/12/2023)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-status-row">
+          <p id="resumo-tabela" class="panel-note" aria-live="polite"></p>
+          <div class="pagination-controls" id="paginacao-tabela"></div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table" id="tabela-episodios">
+            <thead>
+              <tr>
+                <th scope="col">Data (UTC)</th>
+                <th scope="col">Provedor</th>
+                <th scope="col">Serviço</th>
+                <th scope="col">Impacto</th>
+                <th scope="col">Causa primária</th>
+                <th scope="col">Vínculo de ataque</th>
+                <th scope="col">IA ofensiva</th>
+                <th scope="col">Fontes</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p id="vazio-tabela" class="empty-box" hidden>Nenhum episódio corresponde aos filtros desta tabela. Os indicadores gerais continuam usando os filtros globais de cenário e provedor.</p>
+      </section>
+
+      <section class="section" aria-labelledby="sec-metodo-titulo">
+        <h2 id="sec-metodo-titulo">Método, classificação da pesquisa e ameaças à validade</h2>
+        <div id="metodo-grid" class="method-grid"></div>
+        <div class="stack-details">
+          <details open>
+            <summary>Quatro categorias de ameaças à validade e mitigação aplicada</summary>
+            <div id="ameacas-lista" class="stack-list"></div>
+          </details>
+          <details>
+            <summary>Escalas das métricas e regras de ética da coleta</summary>
+            <div id="escalas-etica"></div>
+          </details>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="sec-importa-titulo">
+        <h2 id="sec-importa-titulo">Por que importa: escala das plataformas e impacto prático</h2>
+        <div id="relevancia-lista" class="scale-grid"></div>
+        <p id="impacto-pratico" class="prose-block"></p>
+      </section>
+
+      <section class="section" aria-labelledby="sec-repro-titulo">
+        <h2 id="sec-repro-titulo">Reaproveitamento, fontes e reprodutibilidade</h2>
+        <div id="reaproveitamento-lista" class="stack-list"></div>
+        <div class="downloads-box">
+          <h3>Documentos, auditorias e pacotes de dados</h3>
+          <ul class="download-links">
+            <li><a href="../RELATORIO-FINAL.md" target="_blank" rel="noopener noreferrer">RELATORIO-FINAL.md</a></li>
+            <li><a href="../RELATORIO-FINAL.pdf" target="_blank" rel="noopener noreferrer">RELATORIO-FINAL.pdf</a></li>
+            <li><a href="../dados/dashboard/RESULTADOS.md" target="_blank" rel="noopener noreferrer">dados/dashboard/RESULTADOS.md</a></li>
+            <li><a href="../dados/dashboard/dashboard.json" target="_blank" rel="noopener noreferrer">dados/dashboard/dashboard.json</a></li>
+            <li><a href="../dados/dashboard/decisoes.json" target="_blank" rel="noopener noreferrer">dados/dashboard/decisoes.json</a></li>
+            <li><a href="../dados/dashboard/fontes-consolidacao.json" target="_blank" rel="noopener noreferrer">dados/dashboard/fontes-consolidacao.json</a></li>
+            <li><a href="../dados/dashboard/validacao.json" target="_blank" rel="noopener noreferrer">dados/dashboard/validacao.json</a></li>
+            <li><a href="../dados/cobertura-isabela.md" target="_blank" rel="noopener noreferrer">dados/cobertura-isabela.md</a></li>
+            <li><a href="../dados/cobertura-luis.md" target="_blank" rel="noopener noreferrer">dados/cobertura-luis.md</a></li>
+          </ul>
+          <details class="inline-details">
+            <summary>Comandos offline de reprodução e hashes SHA-256 das entradas</summary>
+            <pre><code>python3 scripts/preparar_dashboard.py
+python3 -m unittest discover -s scripts -p "test_preparar_dashboard.py" -v
+node scripts/test_dashboard_adapter.mjs</code></pre>
+            <ul id="lista-hashes" class="hash-list"></ul>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="dialog-episodio" class="episode-dialog" aria-labelledby="dialog-titulo">
+    <div class="dialog-header">
+      <div>
+        <h2 id="dialog-titulo">Detalhes do episódio</h2>
+        <p id="dialog-subtitulo" class="panel-note"></p>
+      </div>
+      <button type="button" id="btn-fechar-dialog" class="btn btn-secondary" aria-label="Fechar detalhes">Fechar</button>
+    </div>
+    <div id="dialog-corpo" class="dialog-body"></div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

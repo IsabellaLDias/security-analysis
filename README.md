@@ -20,7 +20,12 @@
 
 O **Security Analysis** reúne um estudo empírico baseado no método **GQM (Goal-Question-Metric)** para investigar se houve aumento na frequência de indisponibilidades públicas provocadas por ataques contra plataformas digitais entre 2021–2023 e 2024–2026, além de levantar evidências de uso ofensivo de IA nos incidentes analisados.
 
-O repositório concentra o plano de medição ([PLANO-GQM.md](PLANO-GQM.md)), os relatórios comparativos ([COMPARATIVO-2021-2026.md](COMPARATIVO-2021-2026.md) e [RELACAO-2025-2026.md](RELACAO-2025-2026.md)), os conjuntos de dados coletados em 19/11/2026 ([series-historicas.json](series-historicas.json), [indice-publico.csv](indice-publico.csv) e [cobertura.csv](cobertura.csv)) e scripts em **Python** ([statuspage.py](statuspage.py), [coletar_historicos.py](coletar_historicos.py) e [coletar_indices.py](coletar_indices.py)) que consultam históricos públicos no padrão Statuspage utilizando apenas a biblioteca padrão.
+O repositório concentra:
+
+- **Relatório final e plano GQM:** [RELATORIO-FINAL.md](RELATORIO-FINAL.md), [RELATORIO-FINAL.pdf](RELATORIO-FINAL.pdf), [PLANO-GQM.md](PLANO-GQM.md), além dos documentos preliminares/complementares ([COMPARATIVO-2021-2026.md](COMPARATIVO-2021-2026.md) e [RELACAO-2025-2026.md](RELACAO-2025-2026.md)).
+- **Dashboard interativo e contrato:** interface web estática em [dashboard/](dashboard/index.html) seguindo [DASHBOARD-GUIA.md](DASHBOARD-GUIA.md), [docs/CONTRATO-DASHBOARD.md](docs/CONTRATO-DASHBOARD.md) e [docs/CONTEUDO-ACADEMICO.md](docs/CONTEUDO-ACADEMICO.md).
+- **Dados revisados e consolidados:** revisões individuais (`dados/incidentes-*.json`, `dados/auditoria-*.json`, `dados/cobertura-*.md`), pacote consolidado em `dados/dashboard/` (incluindo [RESULTADOS.md](dados/dashboard/RESULTADOS.md)) e dados brutos de 19/11/2026 ([series-historicas.json](series-historicas.json), [indice-publico.csv](indice-publico.csv) e [cobertura.csv](cobertura.csv)).
+- **Scripts e testes (Python 3.10+ e Node.js, sem dependências externas):** consolidação offline ([scripts/preparar_dashboard.py](scripts/preparar_dashboard.py), [scripts/dashboard-adapter.mjs](scripts/dashboard-adapter.mjs)) e coleta Statuspage ([statuspage.py](statuspage.py), [coletar_historicos.py](coletar_historicos.py) e [coletar_indices.py](coletar_indices.py)).
 
 # 📋 Motivo
 
@@ -47,7 +52,15 @@ Trabalho do laboratório de medição.
    cd security-analysis
    ```
 
-3. Execute os scripts de coleta (não há dependências externas além da biblioteca padrão do Python; a execução atualiza `series-historicas.json`, `indice-publico.csv` e `cobertura.csv`):
+3. Execute os testes e sirva o dashboard localmente (não há dependências externas):
+
+   ```sh
+   python3 -m unittest discover -s scripts -p "test_preparar_dashboard.py" -v
+   node scripts/test_dashboard_adapter.mjs
+   python3 -m http.server 8000
+   ```
+
+   Com o servidor local ativo, abra `http://localhost:8000/dashboard/` no navegador. Para atualizar apenas os dados brutos iniciais de Statuspage:
 
    ```sh
    python3 coletar_historicos.py

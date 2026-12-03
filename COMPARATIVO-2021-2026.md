@@ -1,5 +1,7 @@
 # Quedas públicas e evidência de ataques com IA, 2021–2026
 
+> **Aviso de versão preliminar:** este documento registra a comparação inicial por URL antes da revisão manual dos incidentes, da deduplicação por episódio e do ajuste por dias-serviço observados. Os resultados consolidados e finais do estudo estão em [RELATORIO-FINAL.md](RELATORIO-FINAL.md) e [dados/dashboard/RESULTADOS.md](dados/dashboard/RESULTADOS.md).
+
 ## Frequência observada em três plataformas
 
 Os históricos públicos de GitHub, Discord e Jira Software expuseram os 71 meses de janeiro de 2021 a novembro de 2026. A coleta registrou 1.836 URLs únicas, incluindo avisos menores e manutenções. A tabela seleciona os avisos classificados pela própria plataforma como de impacto maior ou crítico. O período de referência vai de 1º de janeiro de 2021 a 18 de novembro de 2023 (1.052 dias). O recente vai de 1º de janeiro de 2024 a 18 de novembro de 2026 (1.053 dias).
